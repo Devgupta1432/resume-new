@@ -1,0 +1,421 @@
+================================================================================
+AGENTIC RESUME SCREENING PLATFORM - DATA STORAGE GUIDE
+================================================================================
+
+This document explains where data is stored across the application and how to
+access memory snapshots demonstrating what's stored in each memory type.
+
+================================================================================
+1. MEMORY TYPES & STORAGE LOCATIONS
+================================================================================
+
+The application uses 5 independent memory types, all stored IN-MEMORY:
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ MEMORY TYPE 1: SHORT-TERM MEMORY                                            │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Location:        In-memory (Python object in memory_manager)                │
+│ File:            backend/app/memory/manager.py (ShortTermMemory class)      │
+│ Max Entries:     100 entries                                                 │
+│ Persistence:     None - Lost when backend restarts                          │
+│ What's stored:   Temporary processing data, intermediate results            │
+│ Example data:    Current screening context, temp variables                  │
+│ Agent access:    All agents read/write via add_to_memory()                  │
+│ Entry structure: {id, timestamp, content, agent_id, keywords, metadata}     │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ MEMORY TYPE 2: SEMANTIC MEMORY                                              │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Location:        In-memory (Python object in memory_manager)                │
+│ File:            backend/app/memory/manager.py (SemanticMemory class)       │
+│ Max Entries:     500 entries                                                 │
+│ Persistence:     None - Lost when backend restarts                          │
+│ What's stored:   Factual knowledge: job requirements, candidate skills      │
+│ Example data:    "Job requires 5 years Python experience"                   │
+│                  "Candidate has 3 years Java experience"                    │
+│ Agent access:    evaluation_agent, job_analysis_agent                       │
+│ Entry structure: {id, timestamp, content, agent_id, keywords, metadata}     │
+│ Agent ID shown:  evaluation-agent (creates semantic facts about match)      │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ MEMORY TYPE 3: EPISODIC MEMORY                                              │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Location:        In-memory (Python object in memory_manager)                │
+│ File:            backend/app/memory/manager.py (EpisodicMemory class)       │
+│ Max Entries:     1000 entries                                                │
+│ Persistence:     None - Lost when backend restarts                          │
+│ What's stored:   Events and agent execution logs                            │
+│ Example data:    "resume-parsing-agent executed successfully"               │
+│                  "job-analysis-agent execution failed: invalid JSON"        │
+│ Agent access:    All agents (automatically via base.py execute method)      │
+│ Entry structure: {id, timestamp, content, agent_id, keywords, metadata}     │
+│ Why multiple?:   Base class creates one entry per agent execution +         │
+│                  Any agent-specific episodic entries = multiple entries      │
+│ Agent IDs shown: resume-parsing-agent, job-analysis-agent,                 │
+│                  evaluation-agent, screening-agent                          │
+│ AUTO-GENERATED:  Base.py lines 48-54 (success), 57-63 (errors)             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ MEMORY TYPE 4: TAXONOMIC MEMORY                                             │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Location:        In-memory (Python object in memory_manager)                │
+│ File:            backend/app/memory/manager.py (TaxonomicMemory class)      │
+│ Max Entries:     300 entries                                                 │
+│ Persistence:     None - Lost when backend restarts                          │
+│ What's stored:   Hierarchical classifications and categories                │
+│ Example data:    "Skills: {Programming: {Python, Java}, Frameworks: ...}"   │
+│                  Job categorization, candidate level (Junior/Mid/Senior)    │
+│ Agent access:    resume_parsing_agent, job_analysis_agent                   │
+│ Entry structure: {id, timestamp, content, agent_id, keywords, metadata}     │
+│ Agent IDs shown: resume-parsing-agent (candidate skills hierarchy)          │
+│                  job-analysis-agent (job requirements hierarchy)            │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ MEMORY TYPE 5: PROCEDURAL MEMORY                                            │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Location:        In-memory (Python object in memory_manager)                │
+│ File:            backend/app/memory/manager.py (ProceduralMemory class)     │
+│ Max Entries:     200 entries                                                 │
+│ Persistence:     None - Lost when backend restarts                          │
+│ What's stored:   Processes, workflows, algorithms learned                   │
+│ Example data:    "Resume parsing workflow: extract skills → categorize →    │
+│                  score against job requirements"                            │
+│ Agent access:    evaluation_agent (scoring algorithm)                       │
+│ Entry structure: {id, timestamp, content, agent_id, keywords, metadata}     │
+│ Agent IDs shown: evaluation-agent (matching algorithm)                      │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+================================================================================
+2. PERSISTENT STORAGE (DISK)
+================================================================================
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ SCREENING SESSIONS (JSON FILES)                                             │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Location:        screening_sessions/ folder (created when backend starts)   │
+│ Files:           {session_id}.json (one per screening run)                  │
+│ Persistence:     Permanent - Survives backend restart                       │
+│ What's stored:   Session metadata + IDs of memory entries created           │
+│ Example content: {                                                           │
+│                    "session_id": "abc123...",                               │
+│                    "candidate_name": "John Doe",                            │
+│                    "resume_name": "john_resume.pdf",                        │
+│                    "job_description": "Senior Python Developer...",         │
+│                    "status": "completed",                                   │
+│                    "created_at": "2025-01-15T10:30:00",                     │
+│                    "completed_at": "2025-01-15T10:32:00",                   │
+│                    "short_term_entries": ["id1", "id2", ...],               │
+│                    "semantic_entries": ["id3", "id4", ...],                 │
+│                    "episodic_entries": ["id5", "id6", ...],                 │
+│                    "taxonomic_entries": ["id7", "id8", ...],                │
+│                    "procedural_entries": ["id9", "id10", ...]               │
+│                  }                                                           │
+│ Purpose:         Bridges gap between in-memory data and disk storage        │
+│                  Tracks which memory entries belong to which screening      │
+│ How created:     Automatically when screening starts                        │
+│ When updated:    When screening completes                                   │
+│ File path:       C:\...\backend\screening_sessions\{session_id}.json        │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ MEMORY EXPORTS (JSON FILES)                                                 │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Location:        memory_exports/ folder (created on first export)           │
+│ Files:           {session_id}_memory_export.json                            │
+│ Persistence:     Permanent - Survives backend restart                       │
+│ What's stored:   COMPLETE snapshot of all memory entries for a session      │
+│ When created:    Via API call to /api/sessions/{session_id}/memory-export   │
+│ Example content: {                                                           │
+│                    "session_id": "abc123...",                               │
+│                    "export_timestamp": "2025-01-15T10:35:00",               │
+│                    "session_info": {                                        │
+│                      "candidate_name": "John Doe",                          │
+│                      "resume_name": "john_resume.pdf",                      │
+│                      "job_description": "Senior Python...",                 │
+│                      "status": "completed"                                  │
+│                    },                                                       │
+│                    "memory_by_type": {                                      │
+│                      "short_term": [{id, timestamp, content, agent_id, ...}],│
+│                      "semantic": [{id, timestamp, content, agent_id, ...}], │
+│                      "episodic": [{id, timestamp, content, agent_id, ...}], │
+│                      "taxonomic": [{id, timestamp, content, agent_id, ...}],│
+│                      "procedural": [{id, timestamp, content, agent_id, ...}]│
+│                    }                                                        │
+│                  }                                                           │
+│ Purpose:         Demonstrates exactly what was in each memory type          │
+│                  for a specific screening run                               │
+│ File path:       C:\...\backend\memory_exports\{session_id}_memory...json   │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ SAMPLE DATA FILES                                                           │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Location:        sample_data/ folder                                        │
+│ Files:           sample_resume.pdf                                          │
+│                  sample_job_description.txt                                 │
+│ Persistence:     Permanent - Used for testing                               │
+│ Purpose:         Pre-populated test data for quick screening demos          │
+│ File paths:      C:\...\backend\sample_data\*                               │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+================================================================================
+3. FRONTEND STORAGE
+================================================================================
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ BROWSER LOCAL STORAGE                                                       │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Location:        Browser localStorage (Chrome/Firefox/Edge)                 │
+│ Key:             'screeningResult'                                          │
+│ Persistence:     Until user clears browser cache                            │
+│ What's stored:   Complete screening results (matches, scores, details)      │
+│ Example content: {                                                           │
+│                    "sessionId": "abc123...",                                │
+│                    "candidateName": "John Doe",                             │
+│                    "overallMatch": 85,                                      │
+│                    "matches": [...],                                        │
+│                    "timestamp": "2025-01-15T10:32:00"                       │
+│                  }                                                           │
+│ When set:        After screening completes (ResumeScreening.jsx line 114)   │
+│ When loaded:     On component mount (ResumeScreening.jsx lines 16-25)       │
+│ Purpose:         Persists results across page navigation                    │
+│ File:            ResumeScreening.jsx (line 114)                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+================================================================================
+4. HOW TO VIEW STORED DATA
+================================================================================
+
+STEP 1: Run a screening
+─────────────────────
+1. Frontend: http://localhost:5173
+2. Upload resume + job description
+3. Click "Screen Resume"
+4. Wait for screening to complete
+5. Note the session_id shown in results (or check browser console)
+
+STEP 2: Export complete memory snapshot
+────────────────────────────────────────
+Make API request:
+  GET http://localhost:8000/api/sessions/{session_id}/memory-export
+
+Example using curl (from command line):
+  curl http://localhost:8000/api/sessions/abc123/memory-export > memory.json
+
+Result: 
+  - Creates: backend/memory_exports/{session_id}_memory_export.json
+  - Returns: JSON with all entries in all 5 memory types for that session
+  - Shows: Which agent created each entry (agent_id field)
+
+STEP 3: View the export file
+────────────────────────────
+Open file: C:\...\backend\memory_exports\{session_id}_memory_export.json
+Structure shows:
+  - SHORT_TERM entries with agent_id
+  - SEMANTIC entries with agent_id
+  - EPISODIC entries with agent_id (note: multiple from base.py auto-logging)
+  - TAXONOMIC entries with agent_id
+  - PROCEDURAL entries with agent_id
+
+STEP 4: List all exports
+────────────────────────
+Make API request:
+  GET http://localhost:8000/api/memory/exports/list
+
+Result: JSON array of all exported files with timestamps and sizes
+
+STEP 5: Get all current in-memory data
+───────────────────────────────────────
+Make API request:
+  GET http://localhost:8000/api/memory/export
+
+Result: 
+  - Shows EVERYTHING currently in all 5 memory types (all sessions combined)
+  - Shows memory counts and limits for each type
+  - Shows activity log of memory operations
+  - Note: This data is LOST when backend restarts
+
+================================================================================
+5. DATA FLOW DIAGRAM
+================================================================================
+
+┌─────────────┐
+│   RESUME    │
+└──────┬──────┘
+       │
+       ├─→ resume_parsing_agent
+       │        ├─ Extracts text
+       │        ├─ Writes to SEMANTIC (skills, experience)
+       │        └─ Writes to TAXONOMIC (skill hierarchy)
+       │        └─ Writes to EPISODIC (execution log - auto from base.py)
+       │
+├─→ job_analysis_agent
+       │        ├─ Analyzes requirements
+       │        ├─ Writes to SEMANTIC (job requirements)
+       │        └─ Writes to TAXONOMIC (requirements hierarchy)
+       │        └─ Writes to EPISODIC (execution log - auto from base.py)
+       │
+├─→ evaluation_agent
+       │        ├─ Scores match
+       │        ├─ Writes to SEMANTIC (match facts)
+       │        ├─ Writes to PROCEDURAL (scoring algorithm)
+       │        └─ Writes to EPISODIC (execution log - auto from base.py)
+       │
+├─→ screening_agent
+       │        ├─ Coordinates screening
+       │        ├─ Writes to SHORT_TERM (temp results)
+       │        └─ Writes to EPISODIC (execution log - auto from base.py)
+       │
+   ┌───┴──────────────────────────────────┐
+   │   Session saved to JSON file          │
+   │   (screening_sessions/{id}.json)      │
+   │   Tracks memory entry IDs             │
+   └───┬──────────────────────────────────┘
+       │
+   ┌───┴──────────────────────────────────┐
+   │   Export API called                   │
+   │   Collects all entries for session    │
+   │   Saves to JSON file                  │
+   │   (memory_exports/{id}_export.json)   │
+   └───┬──────────────────────────────────┘
+       │
+   ┌───┴──────────────────────────────────┐
+   │   Frontend loads from localStorage    │
+   │   OR fetches from memory_exports/     │
+   │   Shows complete screening results    │
+   └──────────────────────────────────────┘
+
+================================================================================
+6. AGENTS & WHAT THEY STORE
+================================================================================
+
+resume_parsing_agent (backend/app/agents/resume_parsing_agent.py)
+  ├─ EPISODIC: Execution success/failure (auto from base.py)
+  ├─ SEMANTIC: Extracted candidate skills and experience
+  └─ TAXONOMIC: Hierarchical skill categories
+
+job_analysis_agent (backend/app/agents/job_analysis_agent.py)
+  ├─ EPISODIC: Execution success/failure (auto from base.py)
+  ├─ SEMANTIC: Job requirements and qualifications
+  └─ TAXONOMIC: Required skills hierarchy
+
+evaluation_agent (backend/app/agents/evaluation_agent.py)
+  ├─ EPISODIC: Execution success/failure (auto from base.py)
+  ├─ SEMANTIC: Match analysis and score reasoning
+  ├─ PROCEDURAL: Scoring algorithm and methodology
+  └─ SHORT_TERM: Temporary calculation results
+
+screening_agent (backend/app/agents/screening_agent.py)
+  ├─ EPISODIC: Execution success/failure (auto from base.py)
+  ├─ SHORT_TERM: Coordination state and temporary results
+  └─ Orchestrates other agents
+
+Base class (backend/app/agents/base.py)
+  └─ EPISODIC: Automatically creates entry for EVERY agent execution
+     (This is why you see multiple EPISODIC entries even if agent doesn't
+      explicitly add any - base.py lines 48-54 and 57-63)
+
+================================================================================
+7. QUICK START: EXPORT YOUR DATA
+================================================================================
+
+To demonstrate complete storage for a screening run:
+
+OPTION A: Using Browser
+───────────────────────
+1. Run screening at http://localhost:5173
+2. After completion, open browser DevTools (F12)
+3. Go to Application → Storage → Local Storage
+4. Look for key 'screeningResult' - this is frontend storage
+5. Session ID is visible in page
+
+OPTION B: Using API (Recommended)
+─────────────────────────────────
+1. Run screening at http://localhost:5173
+2. Copy session_id from results page or console
+3. Open PowerShell in backend directory
+4. Run: 
+   curl http://localhost:8000/api/sessions/{session_id}/memory-export
+5. Find file: memory_exports/{session_id}_memory_export.json
+6. Open in VS Code or JSON viewer
+7. See complete breakdown of all 5 memory types with agent names
+
+================================================================================
+8. UNDERSTANDING EPISODIC DUPLICATES
+================================================================================
+
+Why do you see multiple EPISODIC entries for the same agent?
+
+Answer: Base class auto-logging
+─────────────────────────────
+
+File: backend/app/agents/base.py
+Lines 48-54: 
+  if success:
+    add_to_memory(MemoryType.EPISODIC, 
+                  f"{agent_name} executed successfully",
+                  agent_id=self.config.agent_id)
+
+Lines 57-63:
+  if error:
+    add_to_memory(MemoryType.EPISODIC,
+                  f"{agent_name} execution failed: {error}",
+                  agent_id=self.config.agent_id)
+
+Result: Every agent creates AT LEAST 1 EPISODIC entry automatically
+        Plus any EPISODIC entries the agent explicitly creates
+        Total: 2+ EPISODIC entries per agent per screening
+
+This is by design - provides complete execution audit trail.
+
+================================================================================
+9. MEMORY LIMITS & OVERFLOW BEHAVIOR
+================================================================================
+
+When a memory type reaches its max_entries limit:
+
+SHORT_TERM:    100 max → Oldest entry deleted when 101st added
+SEMANTIC:      500 max → Oldest entry deleted when 501st added
+EPISODIC:     1000 max → Oldest entry deleted when 1001st added
+TAXONOMIC:     300 max → Oldest entry deleted when 301st added
+PROCEDURAL:    200 max → Oldest entry deleted when 201st added
+
+File: backend/app/memory/manager.py
+See each memory class's add() method for FIFO eviction logic
+
+================================================================================
+10. CLEARING ALL DATA
+================================================================================
+
+To reset everything:
+
+API Request:
+  DELETE http://localhost:8000/api/memory/clear
+
+Result:
+  - Clears all in-memory entries from all 5 memory types
+  - Clears all screening sessions
+  - Clears activity logs
+  - Does NOT delete JSON files (memory_exports/ and screening_sessions/)
+  - Does NOT clear browser localStorage
+
+To delete files too:
+  1. Stop backend
+  2. Delete: screening_sessions/ folder
+  3. Delete: memory_exports/ folder
+  4. Restart backend
+
+================================================================================
+
+Questions? Check agent source files:
+  backend/app/agents/resume_parsing_agent.py     (What SEMANTIC/TAXONOMIC?)
+  backend/app/agents/job_analysis_agent.py       (What SEMANTIC/TAXONOMIC?)
+  backend/app/agents/evaluation_agent.py         (What SEMANTIC/PROCEDURAL?)
+  backend/app/memory/manager.py                  (How memory works)
+  backend/app/memory/session_manager.py          (How sessions persist)
+
+================================================================================
