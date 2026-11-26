@@ -1,0 +1,68 @@
+# Product Manager - Job Description
+
+## Position Overview
+**Company:** InnovateTech Inc  
+**Location:** New York, NY / Remote  
+**Salary:** $150,000 - $220,000  
+**Employment Type:** Full-time  
+**Level:** Senior (5+ years)
+
+## About the Role
+We're looking for an experienced Product Manager to lead the vision and strategy for our 
+flagship SaaS platform. You'll own the complete product lifecycle, from discovery through 
+launch, working cross-functionally with engineering, design, and business teams. This 
+role offers significant impact on company direction and user success.
+
+## Responsibilities
+- Define product vision, strategy, and roadmap
+- Conduct market research and competitive analysis
+- Gather and prioritize customer feedback and requirements
+- Write detailed product requirements and user stories
+- Collaborate with engineering on technical feasibility and planning
+- Partner with design on user experience and interface
+- Track and analyze product metrics and KPIs
+- Launch features and measure success
+- Manage product backlog and sprint planning
+- Lead cross-functional initiatives and stakeholder communication
+- Build relationships with customers and gather insights
+
+## Required Qualifications
+- 5+ years of product management experience
+- Experience with SaaS or enterprise software products
+- Strong analytical and data-driven decision making skills
+- Excellent communication and presentation abilities
+- Experience with Agile/Scrum methodologies
+- Understanding of technical concepts and software development
+- Background in product strategy and roadmap planning
+- Proven track record of shipping successful products
+- Strong project and stakeholder management skills
+- Bachelor's degree in any field (MBA preferred)
+
+## Preferred Qualifications
+- Experience in B2B SaaS with enterprise sales
+- Knowledge of analytics platforms (Mixpanel, Amplitude, Tableau)
+- Experience with API-first product design
+- Familiarity with mobile product development
+- Background in AI/ML product management
+- Experience with internationalization and localization
+- Knowledge of compliance and security requirements (SOC2, HIPAA)
+- Previous startup or scale-up experience
+
+## Technical Stack
+Product Tools: Jira, Confluence, Figma, Miro
+Analytics: Mixpanel, Amplitude, Google Analytics, Tableau
+Collaboration: Slack, Zoom, Asana
+APIs and Integration: REST, GraphQL, Webhooks
+Languages (basic understanding): JavaScript, Python, SQL
+Cloud Platforms: AWS, Azure, Google Cloud
+
+## Benefits
+- Competitive salary and bonus
+- Stock options
+- Comprehensive benefits package
+- Professional development budget
+- Flexible work arrangements
+- Remote work options
+- Executive coaching and mentoring
+
+**How to Apply:** careers@innovatetech.com

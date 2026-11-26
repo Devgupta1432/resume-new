@@ -1,0 +1,59 @@
+# Sophia Anderson - Resume
+
+## Contact Information
+Email: sanderson@email.com
+Phone: (555) 012-3456
+LinkedIn: linkedin.com/in/sophiaanderson
+Location: Denver, CO
+
+## Professional Summary
+Security Engineer and Cloud Security Specialist with 5 years of experience securing enterprise 
+cloud infrastructure. Expert in cloud security, compliance, identity management, and incident 
+response. Passionate about protecting organizations from cyber threats.
+
+## Work Experience
+
+### Senior Cloud Security Engineer
+**CyberSecurity Corp** | Denver, CO | Feb 2022 - Present (1.5 years)
+- Designed and implemented security architecture for multi-cloud infrastructure
+- Led security audit and compliance initiatives achieving SOC 2 Type II certification
+- Implemented identity and access management (IAM) across 100+ cloud accounts
+- Established security incident response procedures reducing MTTR by 50%
+- Technologies: AWS, Azure, Kubernetes Security, IAM, SIEM
+
+### Cloud Security Engineer
+**Security Solutions Inc** | Denver, CO | Jun 2019 - Jan 2022 (2.5 years)
+- Implemented cloud security controls and monitoring
+- Performed security assessments and penetration testing
+- Developed security automation using Terraform
+- Managed compliance with HIPAA, PCI-DSS, and other regulations
+- Technologies: AWS, Cloud Security, Compliance, Python
+
+### Security Analyst
+**Cybersecurity Services Company** | Denver, CO | Jan 2018 - May 2019 (1.5 years)
+- Monitored security alerts and responded to incidents
+- Analyzed malware and security vulnerabilities
+- Maintained firewall and IDS/IPS rules
+- Technologies: Security tools, Networking, Incident Response
+
+## Education
+**Bachelor of Science in Cybersecurity**
+University of Colorado | Graduated May 2017 | GPA: 3.6
+
+## Technical Skills
+**Cloud Security:** AWS, Azure, GCP, IAM, KMS
+**Security Tools:** Splunk, Sumo Logic, Datadog, AWS GuardDuty
+**Compliance:** SOC 2, HIPAA, PCI-DSS, GDPR
+**Network Security:** Firewall, IDS/IPS, VPN, SSL/TLS
+**Incident Response:** SIEM, Forensics, Threat Intelligence
+**Programming:** Python, Bash, Go
+**Infrastructure as Code:** Terraform, CloudFormation
+
+## Certifications
+- AWS Certified Security Specialty (2023)
+- Certified Information Systems Security Professional (CISSP) (2022)
+- Certified Ethical Hacker (CEH) (2021)
+
+## Languages
+- English (Native)
+- German (Intermediate)

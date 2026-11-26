@@ -1,0 +1,53 @@
+# Emily Rodriguez - Resume
+
+## Contact Information
+Email: emily.rodriguez@email.com
+Phone: (555) 456-7890
+GitHub: github.com/emilyrod
+Location: Austin, TX
+
+## Professional Summary
+Full Stack Developer with 3 years of experience building mobile and web applications. 
+Specialized in React Native and Node.js. Passionate about creating user-friendly interfaces 
+and scalable backends. Quick learner with proven track record in startup environments.
+
+## Work Experience
+
+### Full Stack Developer
+**MobileFirst Startup** | Austin, TX | Jun 2022 - Present (1.5 years)
+- Developed and deployed React Native mobile app with 10k+ downloads
+- Built Node.js REST APIs for mobile backend
+- Implemented Firebase authentication and real-time database
+- Technologies: React Native, Node.js, Firebase, MongoDB
+
+### Junior Full Stack Developer
+**WebDev Agency** | Austin, TX | Jan 2021 - May 2022 (1.5 years)
+- Created 5+ client websites using MERN stack
+- Collaborated with designers on UI/UX implementation
+- Maintained and updated existing client applications
+- Technologies: React, Node.js, Express, MySQL
+
+### Intern - Web Developer
+**TechStartup Inc** | Austin, TX | Jun 2020 - Dec 2020 (6 months)
+- Assisted in building company blog and documentation site
+- Fixed bugs and implemented small features
+- Technologies: React, HTML/CSS, JavaScript
+
+## Education
+**Bachelor of Science in Information Technology**
+University of Texas at Austin | Graduated May 2020 | GPA: 3.5
+
+## Technical Skills
+**Languages:** JavaScript, Python, SQL
+**Frontend:** React, React Native, Expo, Tailwind CSS
+**Backend:** Node.js, Express, Firebase
+**Databases:** MongoDB, MySQL
+**Tools:** Git, Jira, Firebase, Postman
+
+## Certifications
+- React Fundamentals (Udemy, 2021)
+- Node.js Complete Guide (Udemy, 2021)
+
+## Languages
+- English (Native)
+- Spanish (Fluent)

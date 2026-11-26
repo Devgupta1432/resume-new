@@ -1,0 +1,65 @@
+# Data Scientist (ML/AI) - Job Description
+
+## Position Overview
+**Company:** IntelliAI Solutions  
+**Location:** San Francisco, CA / Remote  
+**Salary:** $140,000 - $200,000  
+**Employment Type:** Full-time  
+**Level:** Mid-Senior (3+ years)
+
+## About the Role
+We're building the next generation of AI-powered analytics. We need a Data Scientist 
+to develop machine learning models that drive business decisions. You'll work with large 
+datasets, build production ML models, and collaborate with engineers to deploy solutions 
+at scale.
+
+## Responsibilities
+- Develop and train machine learning models for predictive analytics
+- Perform exploratory data analysis and statistical modeling
+- Build data pipelines for feature engineering
+- Deploy ML models to production environments
+- Monitor model performance and implement improvements
+- Collaborate with product teams to define success metrics
+- Document models and create technical reports
+- Mentor junior data scientists
+- Research emerging ML techniques and algorithms
+- Work with SQL to query and prepare large datasets
+
+## Required Qualifications
+- 3+ years of experience in data science or ML engineering
+- Strong proficiency in Python and machine learning libraries (scikit-learn, TensorFlow, PyTorch)
+- Experience with SQL and data manipulation (Pandas, NumPy)
+- Understanding of statistical concepts and hypothesis testing
+- Experience with model evaluation and validation techniques
+- Familiarity with version control (Git)
+- Strong communication and presentation skills
+- Master's degree in Computer Science, Statistics, Mathematics, or related field
+
+## Preferred Qualifications
+- Experience with deep learning and neural networks
+- Knowledge of NLP and computer vision applications
+- Experience with Apache Spark for big data processing
+- Familiarity with cloud platforms (AWS SageMaker, Google Vertex AI)
+- Experience with MLOps and model deployment (Docker, Kubernetes)
+- Knowledge of A/B testing and experimental design
+- Published research or contributions to ML open source projects
+- Experience with time series analysis and forecasting
+
+## Technical Stack
+Languages: Python, R, SQL
+ML Frameworks: TensorFlow, PyTorch, scikit-learn, XGBoost
+Data Processing: Pandas, NumPy, Spark
+Databases: PostgreSQL, MongoDB, Elasticsearch
+Cloud: AWS (SageMaker, EC2), Google Cloud Platform
+Tools: Jupyter, Git, Docker, Kubernetes, MLflow
+Visualization: Matplotlib, Seaborn, Plotly, Tableau
+
+## Benefits
+- Competitive salary and equity
+- Health and wellness benefits
+- Learning and development budget
+- Flexible work arrangements
+- Remote work options
+- Access to cutting-edge ML hardware
+
+**How to Apply:** careers@intelliai.com

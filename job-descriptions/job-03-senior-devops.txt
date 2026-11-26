@@ -1,0 +1,63 @@
+# Senior DevOps Engineer - Job Description
+
+## Position Overview
+**Company:** InfraScale Systems  
+**Location:** Seattle, WA / Remote  
+**Salary:** $170,000 - $210,000  
+**Employment Type:** Full-time  
+**Level:** Senior (5+ years)
+
+## About the Role
+We are seeking a Senior DevOps Engineer to lead our infrastructure and deployment initiatives. 
+You will design and maintain cloud infrastructure serving millions of requests daily, while 
+building and mentoring our DevOps team. This is an opportunity to impact how we scale our 
+platform reliably and securely.
+
+## Responsibilities
+- Design and maintain multi-region AWS infrastructure
+- Develop and maintain Kubernetes clusters and container orchestration
+- Build and optimize CI/CD pipelines for rapid, reliable deployments
+- Implement Infrastructure as Code (Terraform) for reproducible environments
+- Establish monitoring, logging, and alerting strategies
+- Lead incident response and disaster recovery procedures
+- Mentor junior DevOps engineers and conduct code reviews
+- Collaborate with engineering teams on deployment strategies
+- Optimize cloud infrastructure costs and resource utilization
+
+## Required Qualifications
+- 5+ years of DevOps or infrastructure experience
+- Strong experience with AWS (EC2, RDS, S3, Lambda, ECS, EKS)
+- Proficiency with Kubernetes and container technologies (Docker)
+- Experience with Infrastructure as Code (Terraform, CloudFormation)
+- Strong scripting skills (Python, Bash, Go)
+- Experience with CI/CD platforms (GitHub Actions, Jenkins, GitLab CI)
+- Knowledge of Linux system administration
+- Experience with monitoring and logging tools
+- Bachelor's degree in Computer Science or related field
+
+## Preferred Qualifications
+- AWS Certified Solutions Architect Professional
+- Certified Kubernetes Administrator (CKA)
+- Experience with multi-cloud deployments
+- Knowledge of security hardening and compliance
+- Experience with Helm and advanced Kubernetes patterns
+- Familiarity with serverless architectures
+- Database administration experience
+- Experience with disaster recovery and business continuity planning
+
+## Technical Stack
+Cloud: AWS, possibly GCP or Azure
+Container: Kubernetes, Docker
+IaC: Terraform, CloudFormation
+CI/CD: GitHub Actions, Jenkins, GitLab CI
+Monitoring: Prometheus, Grafana
+Languages: Python, Bash, Go
+
+## Benefits
+- Competitive salary and stock options
+- Comprehensive health insurance
+- Professional development budget
+- Flexible work arrangement
+- Remote-first culture
+
+**How to Apply:** careers@infrascale.com

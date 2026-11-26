@@ -1,0 +1,61 @@
+# Marcus Thompson - Resume
+
+## Contact Information
+Email: mthompson@email.com
+Phone: (555) 901-2345
+GitHub: github.com/marcus-dev
+Location: Portland, OR
+
+## Professional Summary
+Solutions Architect with 8 years of enterprise software experience. Specialized in designing 
+scalable enterprise solutions, cloud migration, and API architecture. Proven ability to 
+translate business requirements into technical solutions.
+
+## Work Experience
+
+### Enterprise Solutions Architect
+**Enterprise Systems Corp** | Portland, OR | Apr 2022 - Present (1.5 years)
+- Designed cloud migration strategy for 10+ enterprise clients saving $50M+ in infrastructure costs
+- Architected enterprise API platform serving 5B+ requests/year
+- Led team of 5 architects on complex system designs
+- Established enterprise architecture standards and best practices
+- Technologies: AWS, Kubernetes, API Gateway, Microservices
+
+### Senior Solutions Architect
+**ConsultingTech Inc** | Portland, OR | Jul 2019 - Mar 2022 (2.5 years)
+- Designed solutions for enterprise clients in finance, healthcare, and retail
+- Led technical assessments and architecture reviews
+- Mentored junior architects on enterprise design patterns
+- Technologies: AWS, Azure, Kubernetes, Microservices
+
+### Software Architect
+**Enterprise Software Company** | Portland, OR | Jan 2017 - Jun 2019 (2.5 years)
+- Designed internal platforms serving 500+ engineers
+- Established microservices architecture supporting company growth to unicorn status
+- Implemented API governance and documentation standards
+- Technologies: Java, Spring, Kubernetes, AWS
+
+## Education
+**Master of Science in Computer Science**
+Oregon State University | Graduated May 2015
+
+**Bachelor of Science in Software Engineering**
+University of Washington | Graduated May 2013 | GPA: 3.7
+
+## Technical Skills
+**Cloud Platforms:** AWS, Azure, GCP
+**Architecture:** Microservices, Event-Driven, Serverless, CQRS
+**Containerization:** Kubernetes, Docker, Helm
+**Languages:** Java, Python, Go, JavaScript
+**Databases:** PostgreSQL, MySQL, NoSQL, DynamoDB
+**API:** REST, GraphQL, gRPC
+**Messaging:** Kafka, RabbitMQ, AWS SQS
+
+## Certifications
+- AWS Certified Solutions Architect Professional (2023)
+- Certified Kubernetes Administrator (CKA) (2022)
+- TOGAF 9 Certified (2021)
+
+## Languages
+- English (Native)
+- French (Intermediate)

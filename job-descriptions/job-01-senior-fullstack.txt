@@ -1,0 +1,58 @@
+# Senior Full Stack Engineer - Job Description
+
+## Position Overview
+**Company:** InnovateTech Inc.  
+**Location:** Remote  
+**Salary:** $150,000 - $180,000  
+**Employment Type:** Full-time  
+**Level:** Senior (5+ years)
+
+## About the Role
+We are seeking a Senior Full Stack Engineer to join our growing team. You will be responsible 
+for designing and implementing scalable web applications, leading technical initiatives, and 
+mentoring junior developers. This is an opportunity to work on cutting-edge technologies and 
+make a significant impact on our product roadmap.
+
+## Responsibilities
+- Design and implement scalable backend services using Python or Java
+- Develop modern, responsive frontend interfaces using React or Vue.js
+- Collaborate with product and design teams to implement new features
+- Mentor junior developers and conduct code reviews
+- Participate in architectural decisions and technical planning
+- Optimize application performance and implement monitoring solutions
+- Contribute to CI/CD pipeline improvements
+- Write clean, maintainable code and comprehensive tests
+
+## Required Qualifications
+- 5+ years of professional full-stack development experience
+- Strong proficiency in Python or Java
+- Experience with React.js or Vue.js
+- Solid understanding of microservices architecture
+- Experience with Docker and containerization
+- Knowledge of SQL and NoSQL databases
+- Experience with REST API design and implementation
+- Familiarity with CI/CD pipelines and deployment automation
+- Bachelor's degree in Computer Science or equivalent
+
+## Preferred Qualifications
+- Experience with Kubernetes orchestration
+- AWS or GCP cloud experience
+- GraphQL knowledge
+- Real-time systems experience
+- Open source contributions
+- Experience mentoring engineers
+
+## Technical Stack
+Backend: Python (FastAPI, Django), Java (Spring Boot)
+Frontend: React.js, Vue.js, TypeScript
+Databases: PostgreSQL, MongoDB, Redis
+Infrastructure: Docker, Kubernetes, AWS, GitHub Actions
+
+## Benefits
+- Competitive salary and stock options
+- Comprehensive health insurance
+- Professional development budget
+- Flexible work arrangement
+- Remote-first culture
+
+**How to Apply:** careers@innovatetech.com

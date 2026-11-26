@@ -1,0 +1,59 @@
+# Jessica Lee - Resume
+
+## Contact Information
+Email: jlee@email.com
+Phone: (555) 678-9012
+LinkedIn: linkedin.com/in/jlee
+GitHub: github.com/jessiclee
+Location: Mountain View, CA
+
+## Professional Summary
+Machine Learning Engineer with 4 years of experience building ML systems for production. 
+Specialized in natural language processing and computer vision. Strong background in Python, 
+TensorFlow, and cloud ML platforms.
+
+## Work Experience
+
+### Machine Learning Engineer
+**AI Systems Corp** | Mountain View, CA | Aug 2022 - Present (1 year)
+- Developed NLP models for customer service chatbot processing 100k+ requests/day
+- Implemented ML pipeline using MLflow improving model deployment time
+- Created computer vision model for document classification with 95% accuracy
+- Collaborated with product team to integrate ML features
+- Technologies: Python, TensorFlow, PyTorch, MLflow, GCP
+
+### ML Engineer
+**DataAI Solutions** | Palo Alto, CA | Jan 2020 - Jul 2022 (2.5 years)
+- Built recommendation engine for e-commerce platform serving 5M+ users
+- Implemented A/B testing framework for ML model evaluation
+- Developed data preprocessing pipelines using Apache Spark
+- Technologies: Python, TensorFlow, Spark, AWS SageMaker
+
+### Junior Data Scientist
+**Analytics Company** | San Francisco, CA | Jun 2019 - Dec 2019 (6 months)
+- Analyzed datasets and built predictive models
+- Created data visualizations for business stakeholders
+- Technologies: Python, Pandas, Matplotlib, Scikit-learn
+
+## Education
+**Master of Science in Machine Learning**
+Carnegie Mellon University | Graduated May 2019
+
+**Bachelor of Science in Mathematics**
+Stanford University | Graduated June 2017 | GPA: 3.8
+
+## Technical Skills
+**Languages:** Python, SQL, R, Scala
+**ML Frameworks:** TensorFlow, PyTorch, Scikit-learn, XGBoost
+**Data Processing:** Spark, Pandas, NumPy, SQL
+**Cloud ML:** AWS SageMaker, GCP AI Platform, Azure ML
+**MLOps:** MLflow, DVC, Kubeflow, Docker
+**Monitoring:** Prometheus, Grafana
+
+## Certifications
+- TensorFlow Advanced Techniques (Coursera, 2021)
+- Advanced Machine Learning Specialization (Coursera, 2020)
+
+## Languages
+- English (Native)
+- Mandarin (Intermediate)

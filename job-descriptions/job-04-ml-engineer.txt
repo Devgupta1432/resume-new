@@ -1,0 +1,62 @@
+# Machine Learning Engineer - Job Description
+
+## Position Overview
+**Company:** AICore Technologies  
+**Location:** Mountain View, CA / Remote  
+**Salary:** $180,000 - $220,000  
+**Employment Type:** Full-time  
+**Level:** Senior (4+ years ML)
+
+## About the Role
+We are seeking a Senior Machine Learning Engineer to build AI systems that power our core 
+platform. You will design and deploy ML models in production, optimize model performance, 
+and collaborate with product and data teams. Join us in building the future of AI-driven solutions.
+
+## Responsibilities
+- Design, develop, and deploy machine learning models in production
+- Build data pipelines for model training and inference
+- Optimize model performance and reduce inference latency
+- Implement MLOps practices and monitoring for model health
+- Collaborate with product teams to define ML requirements
+- Conduct model experimentation and A/B testing
+- Mentor junior ML engineers
+- Document model architecture and best practices
+- Stay current with latest ML research and techniques
+
+## Required Qualifications
+- 4+ years of machine learning or data science experience
+- Strong proficiency in Python and ML frameworks (TensorFlow, PyTorch, Scikit-learn)
+- Experience with NLP and/or Computer Vision
+- Solid understanding of statistical concepts and ML algorithms
+- Experience building ML models for production systems
+- Knowledge of data processing and feature engineering
+- Familiarity with cloud ML platforms (AWS SageMaker, GCP AI Platform)
+- Experience with SQL and data analysis
+- Bachelor's degree in Computer Science, Mathematics, Statistics, or related field
+
+## Preferred Qualifications
+- Master's degree in Machine Learning or related field
+- Experience with MLflow, Kubeflow, or other MLOps tools
+- Knowledge of deep learning architectures
+- Experience with time series forecasting or recommendation systems
+- Familiarity with model deployment and serving
+- Experience with distributed training
+- Understanding of ML security and privacy
+- Experience with LLMs or transformers
+
+## Technical Stack
+Languages: Python, SQL, R
+ML Frameworks: TensorFlow, PyTorch, Scikit-learn, XGBoost
+Data Processing: Pandas, Spark, Polars
+Cloud: AWS SageMaker, GCP AI Platform, Azure ML
+MLOps: MLflow, DVC, Kubeflow, Docker
+Monitoring: Prometheus, Grafana
+
+## Benefits
+- Competitive salary and stock options
+- Professional development and conference budget
+- GPU resources for model training
+- Health insurance
+- Flexible work arrangement
+
+**How to Apply:** careers@aicore.com

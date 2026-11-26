@@ -1,0 +1,61 @@
+# Frontend Lead - Job Description
+
+## Position Overview
+**Company:** ModernTech Solutions  
+**Location:** San Francisco, CA / Remote Flexible  
+**Salary:** $160,000 - $200,000  
+**Employment Type:** Full-time  
+**Level:** Senior (Lead)
+
+## About the Role
+We are seeking an experienced Frontend Lead to join our Product Engineering team and lead 
+the development of our customer-facing web applications. This is an opportunity to impact 
+millions of users while working on cutting-edge technologies and building a world-class 
+frontend team.
+
+## Responsibilities
+- Lead the frontend engineering team (5-7 engineers) on product initiatives
+- Design and implement scalable React applications serving 5M+ users
+- Drive technical strategy and architectural decisions for frontend platform
+- Mentor junior engineers and conduct code reviews
+- Collaborate with product, design, and backend teams on feature development
+- Establish best practices for performance, accessibility, and user experience
+- Participate in on-call rotation for production support
+- Drive adoption of new tools and technologies
+
+## Required Qualifications
+- 6+ years of professional web development experience
+- 3+ years of experience with React.js or similar modern frameworks
+- Strong proficiency in JavaScript/TypeScript
+- Experience building responsive, accessible web applications
+- Solid understanding of web performance optimization
+- Experience with version control (Git) and CI/CD pipelines
+- Demonstrated experience mentoring and leading engineers
+- Strong communication and problem-solving skills
+- Bachelor's degree in Computer Science or related field
+
+## Preferred Qualifications
+- Experience with Next.js or other React meta-frameworks
+- Knowledge of state management (Redux, Zustand, Jotai)
+- Familiarity with testing frameworks (Jest, React Testing Library, Cypress)
+- Experience with component-driven development (Storybook)
+- Knowledge of frontend build tools (Vite, Webpack)
+- Experience with GraphQL
+- Understanding of web security best practices
+- Experience with Tailwind CSS
+
+## Technical Stack
+Frontend: React 18+, TypeScript, Vite, Tailwind CSS
+State Management: Redux, Zustand
+Testing: Jest, React Testing Library, Cypress
+API: REST and GraphQL
+Deployment: AWS (Cloudfront, S3)
+
+## Benefits
+- Competitive salary and stock options
+- Professional development budget
+- Health insurance
+- Flexible work arrangement
+- Remote-first culture
+
+**How to Apply:** careers@moderntech.com

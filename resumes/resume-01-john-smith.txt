@@ -1,0 +1,59 @@
+# John Smith - Resume (Original Sample)
+
+## Contact Information
+Email: john.smith@email.com
+Phone: (555) 123-4567
+LinkedIn: linkedin.com/in/johnsmith
+GitHub: github.com/jsmith
+Location: New York, NY
+
+## Professional Summary
+Senior Full Stack Engineer with 5 years of experience building scalable web applications 
+using modern technologies. Proven track record in microservices architecture, cloud 
+infrastructure, and leading technical initiatives.
+
+## Work Experience
+
+### Senior Software Engineer
+**TechCorp Inc** | New York, NY | Jan 2022 - Present (2 years)
+- Architected real-time data processing system handling 1M+ events/day
+- Led team of 3 developers on critical backend services
+- Implemented microservices infrastructure reducing deployment time by 50%
+- Delivered 40% performance improvement through optimization
+- Mentored 3 junior developers and conducted code reviews
+- Technologies: Python, FastAPI, Django, PostgreSQL, Kubernetes, AWS
+
+### Full Stack Developer
+**StartupXYZ** | Palo Alto, CA | Jun 2019 - Dec 2021 (2.5 years)
+- Built full-stack features using Python and React
+- Implemented authentication and authorization systems
+- Optimized database queries reducing API response time by 50%
+- Technologies: Python, Django, React, MongoDB, Docker
+
+### Junior Developer
+**WebDev Solutions** | San Francisco, CA | Jun 2018 - May 2019 (1 year)
+- Developed web applications using JavaScript and Python
+- Assisted in deployment and infrastructure management
+- Technologies: JavaScript, Python, AWS
+
+## Education
+**Bachelor of Science in Computer Science**
+State University | Graduated May 2018 | GPA: 3.8
+
+## Technical Skills
+**Languages:** Python, JavaScript, Java, SQL
+**Backend:** FastAPI, Django, Express.js, Spring Boot
+**Frontend:** React, Vue.js, TypeScript
+**Databases:** PostgreSQL, MongoDB, MySQL
+**Cloud & DevOps:** AWS, Docker, Kubernetes, CI/CD, GitHub Actions
+**Tools:** Git, Jira, Postman, VS Code
+
+## Certifications
+- AWS Solutions Architect Professional (2022)
+- GCP Associate Cloud Engineer (2021)
+- Kubernetes Certified Administrator (CKA) (2021)
+
+## Languages
+- English (Native)
+- Spanish (Intermediate)
+- Mandarin (Basic)

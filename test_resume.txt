@@ -1,0 +1,51 @@
+JOHN SMITH
+john.smith@email.com | (555) 123-4567 | LinkedIn: linkedin.com/in/johnsmith
+
+SUMMARY
+Experienced Software Engineer with 7+ years of experience in full-stack development using React and Node.js. Strong track record of architecting and deploying scalable cloud-based solutions on AWS and Azure platforms. Proven ability to mentor junior developers and lead cross-functional teams.
+
+SKILLS
+- Languages: JavaScript, Python, TypeScript, SQL
+- Frontend: React, Redux, Next.js, TailwindCSS, Webpack
+- Backend: Node.js, Express, FastAPI, GraphQL, RESTful APIs
+- Cloud Platforms: AWS (EC2, S3, Lambda, RDS), Azure (App Service, SQL Database, Cosmos DB), Google Cloud
+- Databases: PostgreSQL, MongoDB, Redis, Elasticsearch
+- DevOps: Docker, Kubernetes, CI/CD (GitHub Actions, Jenkins), Terraform
+- Tools: Git, VS Code, Jira, Figma
+- Microservices: Architecture design, service mesh (Istio), event-driven systems
+
+PROFESSIONAL EXPERIENCE
+
+Senior Software Engineer | TechCorp Inc. | 2021 - Present
+- Led development of cloud-native microservices architecture serving 2M+ daily active users
+- Architected and implemented scalable React frontend with Redux state management
+- Designed and built Node.js backend APIs handling 10K+ requests/second
+- Migrated legacy monolithic application to Kubernetes-based microservices
+- Mentored 5 junior developers, conducting code reviews and technical training
+- Implemented CI/CD pipeline reducing deployment time from 4 hours to 15 minutes
+- Achieved 99.99% uptime SLA for production services
+
+Software Engineer | WebSolutions LLC | 2018 - 2021
+- Developed full-stack web applications using React and Express.js
+- Deployed applications on AWS and Azure cloud platforms
+- Optimized database queries resulting in 40% performance improvement
+- Collaborated with product and design teams to implement new features
+
+Junior Developer | StartupXYZ | 2017 - 2018
+- Contributed to React frontend development
+- Assisted with Node.js backend API development
+- Participated in team code reviews
+
+EDUCATION
+Bachelor of Science in Computer Science
+State University | 2017
+
+CERTIFICATIONS
+- AWS Solutions Architect Associate
+- Azure Administrator
+- Kubernetes Application Developer
+
+ACHIEVEMENTS
+- Recognized as "Engineer of the Year" in 2023
+- Published 3 technical articles on microservices architecture
+- Active contributor to open-source projects

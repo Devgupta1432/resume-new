@@ -1,0 +1,58 @@
+# Alex Martinez - Resume
+
+## Contact Information
+Email: amartinez@email.com
+Phone: (555) 789-0123
+GitHub: github.com/alexmtz
+Location: Chicago, IL
+
+## Professional Summary
+QA Engineer and Test Automation Specialist with 4 years of experience ensuring software 
+quality through comprehensive testing strategies. Proficient in automated testing, test 
+framework development, and CI/CD integration. Dedicated to improving software reliability.
+
+## Work Experience
+
+### Senior QA Engineer
+**QualityTech Inc** | Chicago, IL | Mar 2022 - Present (1.5 years)
+- Led QA strategy for 15+ product releases achieving 95%+ test coverage
+- Developed comprehensive test automation framework using Cypress reducing manual testing by 60%
+- Implemented performance testing using JMeter identifying and resolving bottlenecks
+- Mentored 2 junior QA engineers on best practices
+- Technologies: Cypress, Selenium, JMeter, Python, Jenkins
+
+### QA Automation Engineer
+**SoftwareQA Solutions** | Chicago, IL | Jan 2020 - Feb 2022 (2 years)
+- Created end-to-end test automation for web and mobile applications
+- Built CI/CD integration for automated testing on every commit
+- Developed API testing framework using Postman and Python
+- Maintained and improved test infrastructure
+- Technologies: Selenium, Postman, Python, TestNG, Jenkins
+
+### Junior QA Tester
+**Testing Services Company** | Chicago, IL | Jun 2019 - Dec 2019 (6 months)
+- Performed manual testing of web applications
+- Documented bugs and created detailed test reports
+- Assisted in test automation implementation
+- Technologies: Selenium, SQL, TestNG
+
+## Education
+**Bachelor of Science in Software Quality Assurance**
+Illinois State University | Graduated May 2019 | GPA: 3.5
+
+## Technical Skills
+**Test Automation:** Cypress, Selenium, TestNG, Postman
+**Languages:** Python, Java, JavaScript, SQL
+**API Testing:** REST, GraphQL, Postman, Newman
+**Performance Testing:** JMeter, Locust
+**CI/CD:** Jenkins, GitHub Actions, GitLab CI
+**Databases:** PostgreSQL, MySQL
+**Tools:** Git, Jira, TestRail, Chrome DevTools
+
+## Certifications
+- Certified QA Engineer (ISTQB) (2022)
+- Cypress Testing Complete (Udemy, 2021)
+
+## Languages
+- English (Native)
+- Spanish (Intermediate)

@@ -1,0 +1,63 @@
+# Michael Chen - Resume
+
+## Contact Information
+Email: mchen@email.com
+Phone: (555) 345-6789
+GitHub: github.com/mchen-dev
+Location: Seattle, WA
+
+## Professional Summary
+Backend-focused Full Stack Engineer with 6 years of experience designing and implementing 
+high-performance distributed systems. Expert in microservices architecture, cloud infrastructure, 
+and DevOps practices. Track record of delivering scalable solutions for enterprise clients.
+
+## Work Experience
+
+### Principal Software Engineer
+**CloudSystems Inc** | Seattle, WA | Mar 2022 - Present (1.5 years)
+- Architected microservices infrastructure serving 10M+ daily requests
+- Led migration of monolithic application to Kubernetes, reducing deployment time by 70%
+- Designed event-driven system processing 100k events/second
+- Established standards for code quality, security, and performance
+- Mentored team of 5 engineers on system design principles
+- Technologies: Python, Java, Kubernetes, AWS, Kafka, PostgreSQL
+
+### Senior Backend Engineer
+**EnterpriseWeb Solutions** | Seattle, WA | Jan 2020 - Feb 2022 (2 years)
+- Developed RESTful and GraphQL APIs serving mobile and web clients
+- Implemented caching layer with Redis reducing database load by 80%
+- Built automated testing framework improving code coverage to 85%
+- Optimized database queries resulting in 50% faster API response times
+- Technologies: Python, Java, Node.js, PostgreSQL, Redis, AWS
+
+### Backend Developer
+**StartupTech** | Palo Alto, CA | Jun 2017 - Dec 2019 (2.5 years)
+- Built backend services for real-time collaboration platform
+- Implemented JWT authentication and authorization
+- Developed data import/export pipelines
+- Technologies: Python, Django, MongoDB, AWS
+
+## Education
+**Master of Science in Computer Science**
+University of Washington | Graduated June 2017
+
+**Bachelor of Science in Computer Science**
+Washington State University | Graduated May 2015 | GPA: 3.7
+
+## Technical Skills
+**Languages:** Python, Java, JavaScript, Go, SQL
+**Backend:** Django, FastAPI, Spring Boot, Node.js/Express, Gin
+**Databases:** PostgreSQL, MySQL, MongoDB, Cassandra, Redis
+**Message Queues:** Kafka, RabbitMQ, AWS SQS
+**Cloud & DevOps:** AWS, Kubernetes, Docker, Terraform
+**CI/CD:** GitHub Actions, Jenkins, GitLab CI
+**Monitoring:** Prometheus, Grafana, ELK Stack
+
+## Certifications
+- AWS Certified Solutions Architect Professional (2022)
+- Certified Kubernetes Administrator (CKA) (2021)
+- AWS Certified Developer Associate (2020)
+
+## Languages
+- English (Native)
+- Mandarin Chinese (Fluent)

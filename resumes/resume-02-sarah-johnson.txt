@@ -1,0 +1,57 @@
+# Sarah Johnson - Resume
+
+## Contact Information
+Email: sarah.johnson@email.com
+Phone: (555) 234-5678
+LinkedIn: linkedin.com/in/sarahjohnson
+Location: San Francisco, CA
+
+## Professional Summary
+Data-driven Full Stack Engineer with 4 years of experience building scalable web applications. 
+Specialized in React, Python, and cloud infrastructure. Strong background in agile environments 
+and cross-functional team collaboration.
+
+## Work Experience
+
+### Senior Frontend Engineer
+**TechVision Corp** | San Francisco, CA | Jan 2023 - Present (1 year)
+- Led redesign of customer dashboard, improving load time by 60%
+- Implemented responsive React components used by 50k+ users
+- Mentored 2 junior frontend developers
+- Architected component library with 100+ reusable UI components
+- Technologies: React, TypeScript, Webpack, Redux
+
+### Full Stack Developer
+**DataFlow Systems** | Palo Alto, CA | Jun 2021 - Dec 2022 (1.5 years)
+- Developed full-stack features using Django and React
+- Implemented PostgreSQL database optimization reducing query time by 45%
+- Built CI/CD pipelines using GitHub Actions
+- Collaborated with product and design teams on feature implementation
+- Technologies: Python, Django, React, PostgreSQL, Docker
+
+### Junior Web Developer
+**StartupXYZ** | Palo Alto, CA | Jun 2020 - May 2021 (1 year)
+- Built static and dynamic web pages using HTML, CSS, JavaScript
+- Assisted in deploying applications to AWS
+- Participated in daily standups and sprint planning
+- Technologies: JavaScript, HTML/CSS, AWS, Git
+
+## Education
+**Bachelor of Science in Software Engineering**
+University of California, Berkeley | Graduated May 2020 | GPA: 3.6
+
+## Technical Skills
+**Languages:** Python, JavaScript, TypeScript, SQL, HTML/CSS
+**Frontend:** React, Redux, Material-UI, Tailwind CSS, Next.js
+**Backend:** Django, FastAPI, Flask, Node.js/Express
+**Databases:** PostgreSQL, MongoDB, Redis
+**DevOps:** Docker, GitHub Actions, AWS (EC2, S3, RDS), GCP
+**Tools:** Git, Jira, Figma, VS Code, Postman
+
+## Certifications
+- AWS Certified Solutions Architect Associate (2023)
+- React Advanced Patterns (Egghead.io, 2022)
+
+## Languages
+- English (Native)
+- Spanish (Intermediate)

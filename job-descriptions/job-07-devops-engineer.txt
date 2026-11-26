@@ -1,0 +1,68 @@
+# DevOps Engineer - Job Description
+
+## Position Overview
+**Company:** CloudScale Systems  
+**Location:** Austin, TX / Remote  
+**Salary:** $130,000 - $180,000  
+**Employment Type:** Full-time  
+**Level:** Mid-Senior (3+ years)
+
+## About the Role
+Join our infrastructure team to build and maintain scalable cloud systems. You'll design 
+CI/CD pipelines, manage containerized applications, and ensure system reliability. This 
+role offers the opportunity to work on infrastructure serving millions of users while 
+mentoring team members.
+
+## Responsibilities
+- Design and implement CI/CD pipelines and automation
+- Manage and optimize cloud infrastructure (AWS, Azure, GCP)
+- Containerize applications using Docker and Kubernetes
+- Implement Infrastructure as Code (Terraform, CloudFormation)
+- Monitor system performance and implement improvements
+- Troubleshoot production issues and implement solutions
+- Automate deployment processes and monitoring
+- Design disaster recovery and backup strategies
+- Collaborate with development teams on deployment strategies
+- Maintain security best practices and compliance
+
+## Required Qualifications
+- 3+ years of DevOps or infrastructure engineering experience
+- Strong knowledge of cloud platforms (AWS, Azure, or GCP)
+- Experience with Kubernetes orchestration
+- Proficiency in Docker containerization
+- Strong scripting skills (Bash, Python, PowerShell)
+- Experience with CI/CD tools (Jenkins, GitHub Actions, GitLab CI)
+- Knowledge of Infrastructure as Code (Terraform, CloudFormation, Ansible)
+- Understanding of networking and security concepts
+- Experience with Linux/Unix systems
+- Strong troubleshooting and problem-solving abilities
+
+## Preferred Qualifications
+- AWS Certified Solutions Architect or DevOps Professional
+- Experience with Helm and Kubernetes operators
+- Knowledge of service mesh technologies (Istio, Linkerd)
+- Experience with observability tools (Prometheus, Grafana, ELK Stack)
+- Familiarity with ArgoCD or Flux for GitOps
+- Knowledge of container registry management (Docker Registry, ECR)
+- Experience with microservices architecture
+- Understanding of serverless computing (Lambda, Cloud Functions)
+
+## Technical Stack
+Cloud: AWS (EC2, S3, Lambda, RDS), Azure, Google Cloud Platform
+Containerization: Docker, Kubernetes, Helm
+IaC: Terraform, CloudFormation, Ansible
+CI/CD: Jenkins, GitHub Actions, GitLab CI, ArgoCD
+Scripting: Bash, Python, PowerShell
+Monitoring: Prometheus, Grafana, Datadog, ELK Stack
+Networking: VPC, Load Balancers, DNS, CDN
+Databases: PostgreSQL, MongoDB, RDS
+
+## Benefits
+- Competitive salary
+- Stock options
+- Comprehensive health coverage
+- Professional development allowance
+- Flexible schedule and remote work
+- Continuous learning opportunities
+
+**How to Apply:** careers@cloudscale.com

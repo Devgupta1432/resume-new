@@ -1,0 +1,60 @@
+# Priya Patel - Resume
+
+## Contact Information
+Email: ppatel@email.com
+Phone: (555) 890-1234
+LinkedIn: linkedin.com/in/priyapatel
+Location: San Jose, CA
+
+## Professional Summary
+Senior Product Manager with 7 years of experience leading product strategy and development 
+at high-growth tech companies. Track record of launching successful products, driving user 
+adoption, and building high-performing product teams.
+
+## Work Experience
+
+### Senior Product Manager
+**ProductCo Inc** | San Jose, CA | Jan 2023 - Present (1 year)
+- Led product strategy for 3 B2B SaaS products managing $10M+ in annual revenue
+- Collaborated with engineering and design to launch 5 major features
+- Increased user engagement by 40% through feature prioritization and optimization
+- Built and mentored product team of 4 junior PMs
+- Technologies: Product strategy, Jira, Analytics, SQL
+
+### Product Manager
+**Tech Innovations** | San Jose, CA | Jun 2020 - Dec 2022 (2.5 years)
+- Managed product roadmap for mobile app serving 2M+ users
+- Defined product requirements and worked with engineers on implementation
+- Conducted user research and competitive analysis
+- Improved conversion rate by 25% through A/B testing
+- Technologies: Figma, Analytics, SQL, Jira
+
+### Associate Product Manager
+**StartupTech** | San Francisco, CA | Jan 2019 - May 2020 (1.5 years)
+- Assisted in product strategy and feature prioritization
+- Collected and analyzed user feedback
+- Supported launch of 2 new features
+- Technologies: Mixpanel, Jira, SQL
+
+## Education
+**Master of Business Administration (MBA)**
+UC Berkeley Haas School of Business | Graduated May 2018
+
+**Bachelor of Science in Engineering**
+UC San Diego | Graduated May 2016 | GPA: 3.7
+
+## Technical Skills
+**Analytics Tools:** Google Analytics, Mixpanel, Amplitude, Tableau
+**Product Tools:** Jira, Figma, Notion, Intercom
+**Data Analysis:** SQL, Python, Excel
+**Research:** User interviews, surveys, competitive analysis
+**Methodologies:** Agile, OKRs, Design Thinking
+
+## Certifications
+- Product Management Certification (ProductSchool, 2020)
+- Data Analytics Professional (Coursera, 2019)
+
+## Languages
+- English (Native)
+- Hindi (Fluent)
+- Spanish (Basic)

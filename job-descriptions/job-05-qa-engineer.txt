@@ -1,0 +1,64 @@
+# QA Engineer (Test Automation) - Job Description
+
+## Position Overview
+**Company:** QualityFirst Inc  
+**Location:** Chicago, IL / Remote  
+**Salary:** $120,000 - $160,000  
+**Employment Type:** Full-time  
+**Level:** Senior (4+ years)
+
+## About the Role
+We are seeking a Senior QA Engineer to lead quality assurance efforts and build our test 
+automation infrastructure. You will own the testing strategy for our products, lead a team 
+of QA engineers, and ensure high-quality releases. This role offers the opportunity to impact 
+product reliability and user satisfaction.
+
+## Responsibilities
+- Develop and execute comprehensive test strategies and plans
+- Design and implement automated testing frameworks and tools
+- Lead QA team on testing initiatives and best practices
+- Build CI/CD integration for automated testing on every commit
+- Perform performance, security, and load testing
+- Analyze test results and report on quality metrics
+- Collaborate with developers on bug resolution
+- Mentor junior QA engineers
+- Stay current with testing tools and methodologies
+
+## Required Qualifications
+- 4+ years of QA or test automation experience
+- Strong proficiency in test automation tools (Selenium, Cypress, TestNG)
+- Experience with web application testing
+- Proficiency in at least one programming language (Python, Java, JavaScript)
+- Understanding of CI/CD pipelines and integration
+- Experience with API testing and tools (Postman, REST Assured)
+- Knowledge of SQL for database testing
+- Strong analytical and problem-solving skills
+- Bachelor's degree in Computer Science or related field
+
+## Preferred Qualifications
+- ISTQB Certified QA Engineer
+- Experience with mobile app testing (Appium)
+- Knowledge of performance testing tools (JMeter, Locust)
+- Experience with Kubernetes testing
+- Familiarity with BDD frameworks (Cucumber, SpecFlow)
+- Experience with Docker and containerized testing
+- Knowledge of security testing and penetration testing
+- Experience with TestRail or similar test management tools
+
+## Technical Stack
+Test Automation: Cypress, Selenium, Postman, TestNG
+Languages: Python, Java, JavaScript
+API Testing: REST, GraphQL
+Performance Testing: JMeter, Locust
+CI/CD: Jenkins, GitHub Actions, GitLab CI
+Databases: PostgreSQL, MySQL
+Tools: Git, Jira, Chrome DevTools
+
+## Benefits
+- Competitive salary
+- Health insurance
+- Professional development budget
+- Flexible work arrangement
+- Remote work options
+
+**How to Apply:** careers@qualityfirst.com

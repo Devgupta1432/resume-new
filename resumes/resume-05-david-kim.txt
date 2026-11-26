@@ -1,0 +1,58 @@
+# David Kim - Resume
+
+## Contact Information
+Email: dkim@email.com
+Phone: (555) 567-8901
+LinkedIn: linkedin.com/in/dkim
+Location: Boston, MA
+
+## Professional Summary
+DevOps Engineer and Cloud Infrastructure Specialist with 5 years of experience managing 
+and automating cloud infrastructure at scale. Expert in AWS, Kubernetes, and Infrastructure 
+as Code. Passionate about reliability, security, and automation.
+
+## Work Experience
+
+### Senior DevOps Engineer
+**CloudInfra Inc** | Boston, MA | Feb 2022 - Present (1.5 years)
+- Designed and implemented multi-region AWS infrastructure supporting 50M+ requests/day
+- Established CI/CD pipelines using GitHub Actions and GitLab CI
+- Implemented infrastructure as code using Terraform managing 200+ resources
+- Reduced infrastructure costs by 35% through optimization and right-sizing
+- Led on-call team for incident management and disaster recovery
+- Technologies: AWS, Kubernetes, Terraform, Docker, GitHub Actions
+
+### DevOps Engineer
+**TechOps Solutions** | Boston, MA | Jun 2019 - Jan 2022 (2.5 years)
+- Managed Kubernetes clusters handling 10M+ deployments/month
+- Implemented monitoring and alerting using Prometheus and Grafana
+- Built deployment automation reducing deployment time from 2 hours to 15 minutes
+- Technologies: Kubernetes, AWS, Docker, Prometheus, Grafana
+
+### Junior Systems Administrator
+**IT Services Company** | Boston, MA | Jun 2018 - May 2019 (1 year)
+- Managed Linux servers and networking infrastructure
+- Implemented backup and disaster recovery solutions
+- Technologies: Linux, AWS, Networking
+
+## Education
+**Bachelor of Science in Computer Science**
+Boston University | Graduated May 2018 | GPA: 3.6
+
+## Technical Skills
+**Cloud Platforms:** AWS (EC2, RDS, S3, Lambda, ECS, EKS, CloudFormation)
+**Container Orchestration:** Kubernetes, Docker, Docker Compose
+**Infrastructure as Code:** Terraform, Ansible, CloudFormation
+**CI/CD:** GitHub Actions, GitLab CI, Jenkins
+**Monitoring & Logging:** Prometheus, Grafana, ELK Stack, Datadog
+**Programming:** Python, Bash, Go
+**Databases:** PostgreSQL, MySQL, RDS, DynamoDB
+
+## Certifications
+- AWS Certified Solutions Architect Professional (2022)
+- Certified Kubernetes Administrator (CKA) (2021)
+- AWS Certified DevOps Engineer Professional (2020)
+
+## Languages
+- English (Native)
+- Korean (Intermediate)

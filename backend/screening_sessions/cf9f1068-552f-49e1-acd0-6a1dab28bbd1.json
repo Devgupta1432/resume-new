@@ -1,0 +1,34 @@
+{
+  "session_id": "cf9f1068-552f-49e1-acd0-6a1dab28bbd1",
+  "candidate_name": "John Smith",
+  "resume_name": "resume-01-john-smith.txt",
+  "job_description": "# Senior Full Stack Engineer - Job Description\r\n\r\n## Position Overview\r\n**Company:** InnovateTech Inc.  \r\n**Location:** Remote  \r\n**Salary:** $150,000 - $180,000  \r\n**Employment Type:** Full-time  \r\n**Level:** Senior (5+ years)\r\n\r\n## About the Role\r\nWe are seeking a Senior Full Stack Engineer to join our growing team. You will be responsible \r\nfor designing and implementing scalable web applications, leading technical initiatives, and \r\nmentoring junior developers. This is an opportunity to work on cutting-edge technologies and \r\nmake a significant impact on our product roadmap.\r\n\r\n## Responsibilities\r\n- Design and implement scalable backend services using Python or Java\r\n- Develop modern, responsive frontend interfaces using React or Vue.js\r\n- Collaborate with product and design teams to implement new features\r\n- Mentor junior developers and conduct code reviews\r\n- Participate in architectural decisions and technical planning\r\n- Optimize application performance and implement monitoring solutions\r\n- Contribute to CI/CD pipeline improvements\r\n- Write clean, maintainable code and comprehensive tests\r\n\r\n## Required Qualifications\r\n- 5+ years of professional full-stack development experience\r\n- Strong proficiency in Python or Java\r\n- Experience with React.js or Vue.js\r\n- Solid understanding of microservices architecture\r\n- Experience with Docker and containerization\r\n- Knowledge of SQL and NoSQL databases\r\n- Experience with REST API design and implementation\r\n- Familiarity with CI/CD pipelines and deployment automation\r\n- Bachelor's degree in Computer Science or equivalent\r\n\r\n## Preferred Qualifications\r\n- Experience with Kubernetes orchestration\r\n- AWS or GCP cloud experience\r\n- GraphQL knowledge\r\n- Real-time systems experience\r\n- Open source contributions\r\n- Experience mentoring engineers\r\n\r\n## Technical Stack\r\nBackend: Python (FastAPI, Django), Java (Spring Boot)\r\nFrontend: React.js, Vue.js, TypeScript\r\nDatabases: PostgreSQL, MongoDB, Redis\r\nInfrastructure: Docker, Kubernetes, AWS, GitHub Actions\r\n\r\n## Benefits\r\n- Competitive salary and stock options\r\n- Comprehensive health insurance\r\n- Professional development budget\r\n- Flexible work arrangement\r\n- Remote-first culture\r\n\r\n**How to Apply:** careers@innovatetech.com\r\n",
+  "status": "completed",
+  "score": null,
+  "recommendation": "strong_match",
+  "created_at": "2026-11-26T09:33:10.736519",
+  "completed_at": "2026-11-26T09:34:18.008118",
+  "episodic_entries": [
+    "ce504bf5-945b-483a-a857-952189a1fc73",
+    "06a31a5a-8126-40e9-9616-05b1e6cb573b",
+    "4082a0ea-17bd-44f2-86ad-ccdf7a8f87de",
+    "42e12fce-4b67-44db-9f70-a438e1160be9",
+    "75ec3781-f6c9-4c35-8623-6c2e2413c778",
+    "01a23312-2ea8-4224-b28a-ef10251d4284",
+    "c180cb43-e914-46d0-b2a6-cbe11c7f15aa"
+  ],
+  "semantic_entries": [
+    "4609412f-4238-4267-bd41-b0a3e64e48b7",
+    "d4f0719d-c76e-4e8e-ba99-852bf401f350"
+  ],
+  "taxonomic_entries": [
+    "b7f90369-3517-40f3-bd9a-bcd6eedfe4f9"
+  ],
+  "procedural_entries": [
+    "fe0563f4-aa35-4234-8ae2-de60ad7e293e"
+  ],
+  "short_term_entries": [
+    "d209825f-cf12-4c30-b9de-c42a715c02d3"
+  ],
+  "evaluation_details": null
+}
