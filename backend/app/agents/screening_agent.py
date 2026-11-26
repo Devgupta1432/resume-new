@@ -32,10 +32,23 @@ Provide screening results in JSON format.""",
         self,
         resume_data: dict,
         job_analysis: dict,
+        semantic_similarity: float = None,
+        similarity_interpretation: str = "",
         **kwargs
     ) -> Any:
         """Screen a candidate against job requirements."""
         config = self.get_config()
+        
+        # Build similarity context if available
+        similarity_context = ""
+        if semantic_similarity is not None:
+            similarity_context = f"""
+
+SEMANTIC ALIGNMENT:
+Semantic Similarity Score: {semantic_similarity:.2%}
+Interpretation: {similarity_interpretation}
+(This measures how semantically similar the resume text is to the job description text)
+Use this as additional evidence of alignment - high scores indicate good thematic fit."""
         
         messages = [
             {
@@ -50,7 +63,7 @@ CANDIDATE RESUME:
 {json.dumps(resume_data, indent=2)}
 
 JOB REQUIREMENTS:
-{json.dumps(job_analysis, indent=2)}
+{json.dumps(job_analysis, indent=2)}{similarity_context}
 
 Provide your screening in JSON format with:
 {{
@@ -81,13 +94,16 @@ Provide your screening in JSON format with:
             content={
                 "candidate": resume_data.get("name"),
                 "screening_result": result,
+                "semantic_similarity": semantic_similarity,
+                "semantic_interpretation": similarity_interpretation,
             },
             agent_id=self.config.agent_id,
-            keywords=["screening", resume_data.get("name", "")],
+            keywords=["screening", resume_data.get("name", ""), "semantic"],
             metadata={
                 "agent": "screening",
                 "type": "screening_result",
                 "preliminary_score": result.get("preliminary_score", 0),
+                "semantic_similarity": semantic_similarity,
             },
         )
         

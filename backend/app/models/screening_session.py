@@ -1,6 +1,6 @@
 """Screening session model for tracking candidate screenings."""
 from datetime import datetime
-from typing import Optional, List, Dict, Any
+from typing import Optional, List, Dict, Any, Union
 from dataclasses import dataclass, asdict
 
 
@@ -18,15 +18,18 @@ class ScreeningSession:
     created_at: datetime = None
     completed_at: Optional[datetime] = None
     
-    # Related memory entry IDs
-    episodic_entries: List[str] = None
-    semantic_entries: List[str] = None
-    taxonomic_entries: List[str] = None
-    procedural_entries: List[str] = None
-    short_term_entries: List[str] = None
+    # Related memory entry IDs or full entries
+    episodic_entries: Union[List[str], List[Dict[str, Any]]] = None
+    semantic_entries: Union[List[str], List[Dict[str, Any]]] = None
+    taxonomic_entries: Union[List[str], List[Dict[str, Any]]] = None
+    procedural_entries: Union[List[str], List[Dict[str, Any]]] = None
+    short_term_entries: Union[List[str], List[Dict[str, Any]]] = None
     
     # Additional metadata
     evaluation_details: Optional[Dict[str, Any]] = None
+    
+    # Flag to indicate whether entries are full objects or just IDs
+    entries_are_full_objects: bool = False
     
     def __post_init__(self):
         if self.created_at is None:

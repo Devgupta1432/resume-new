@@ -77,10 +77,56 @@ Your role is to:
         if not resume_parsing.success:
             raise Exception(f"Resume parsing failed: {resume_parsing.error}")
         
-        # Step 3: Screen candidate
+        # [NEW] Step 2.5: Calculate vector similarity between resume and job
+        semantic_similarity = None
+        similarity_interpretation = ""
+        try:
+            from app.memory.embeddings import embed_text, calculate_similarity
+            
+            # Create embeddings
+            resume_embedding = embed_text(resume_text)
+            job_embedding = embed_text(job_description)
+            
+            if resume_embedding and job_embedding:
+                # Calculate similarity (0-1 scale)
+                semantic_similarity = calculate_similarity(resume_embedding, job_embedding)
+                
+                # Interpret similarity score
+                if semantic_similarity >= 0.8:
+                    similarity_interpretation = f"Excellent semantic alignment ({semantic_similarity:.1%})"
+                elif semantic_similarity >= 0.6:
+                    similarity_interpretation = f"Strong semantic alignment ({semantic_similarity:.1%})"
+                elif semantic_similarity >= 0.4:
+                    similarity_interpretation = f"Moderate semantic alignment ({semantic_similarity:.1%})"
+                else:
+                    similarity_interpretation = f"Weak semantic alignment ({semantic_similarity:.1%})"
+                
+                # Store in memory
+                memory_manager.add_to_memory(
+                    MemoryType.SEMANTIC,
+                    content={
+                        "type": "semantic_similarity",
+                        "similarity_score": semantic_similarity,
+                        "interpretation": similarity_interpretation,
+                        "resume_embedding_dims": len(resume_embedding),
+                        "job_embedding_dims": len(job_embedding),
+                    },
+                    agent_id=self.config.agent_id,
+                    keywords=["semantic", "similarity", "alignment"],
+                    metadata={"similarity_score": semantic_similarity},
+                )
+                
+                print(f"[+] Semantic Similarity: {similarity_interpretation}")
+        except Exception as e:
+            print(f"[-] Error calculating semantic similarity: {str(e)}")
+            semantic_similarity = None
+        
+        # Step 3: Screen candidate (with semantic similarity context)
         screening = await self.screening_agent.execute(
             resume_data=resume_parsing.output,
             job_analysis=job_analysis.output,
+            semantic_similarity=semantic_similarity,
+            similarity_interpretation=similarity_interpretation,
         )
         
         if not screening.success:
@@ -91,6 +137,7 @@ Your role is to:
             resume_data=resume_parsing.output,
             job_analysis=job_analysis.output,
             screening_result=screening.output,
+            semantic_similarity=semantic_similarity,
         )
         
         if not evaluation.success:

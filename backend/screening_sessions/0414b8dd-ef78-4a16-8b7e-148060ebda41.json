@@ -1,0 +1,1022 @@
+{
+  "session_id": "0414b8dd-ef78-4a16-8b7e-148060ebda41",
+  "candidate_name": "Not provided",
+  "resume_name": "test_resume_vector.txt",
+  "job_description": "# Senior Full Stack Engineer - Job Description\n\n## Position Overview\nCompany: InnovateTech Inc.\nLocation: Remote\nSalary: $150,000 - $180,000\nEmployment Type: Full-time\nLevel: Senior (5+ years)\n\n## Responsibilities\n- Design and implement scalable backend services using Python or Java\n- Develop modern, responsive frontend interfaces using React or Vue.js\n- Mentor junior developers and conduct code reviews\n- Participate in architectural decisions and technical planning\n\n## Required Qualifications\n- 5+ years of professional full-stack development experience\n- Strong proficiency in Python or Java\n- Experience with React.js or Vue.js\n- Microservices architecture experience\n- Docker and containerization knowledge\n- SQL and NoSQL databases\n- REST API design and implementation\n- CI/CD pipelines and deployment automation\n\n## Preferred Qualifications\n- Kubernetes orchestration\n- AWS or GCP cloud experience\n- GraphQL knowledge\n- Real-time systems experience\n- Mentoring experience\n",
+  "status": "completed",
+  "score": null,
+  "recommendation": "strong_match",
+  "created_at": "2026-11-26T13:38:51.777405",
+  "completed_at": "2026-11-26T13:39:43.718577",
+  "episodic_entries": [
+    "d7b680d2-28b2-4330-9a6d-fb64fadcff2d",
+    "8fb9b730-f5cb-4335-ab4a-7e49debf30c9",
+    "0463f2a1-fe2f-4596-adb9-ac8d0e78f5f8",
+    "02c48edd-85d7-401d-bc7e-0d6b137b580f",
+    "0acaf824-a34e-4fb8-b5c8-358170558991",
+    "62622a42-c3b7-48a5-b8a6-82352f826085",
+    "898a28be-a580-4f6d-b0d0-d99a5bbd12c9"
+  ],
+  "semantic_entries": [
+    "f8763512-f6a2-49e5-9ec5-54cd2022c8e7",
+    "aa2d754c-5b89-4ae6-ab43-3c72a9d91620",
+    "004cecaa-b690-4f9b-b7dd-3d80871dd120"
+  ],
+  "taxonomic_entries": [
+    "0e43017b-4155-4ef9-a1ff-1efef9532611"
+  ],
+  "procedural_entries": [
+    "c9a851f4-1a85-43d7-88b4-7012dddb6140"
+  ],
+  "short_term_entries": [
+    "2a8d311d-fa8e-4c81-bf15-d431e4d2523f"
+  ],
+  "evaluation_details": null,
+  "entries_are_full_objects": false,
+  "memory_content": {
+    "episodic": [
+      {
+        "id": "d7b680d2-28b2-4330-9a6d-fb64fadcff2d",
+        "memory_type": "episodic",
+        "agent_id": "resume-parsing-agent",
+        "content": {
+          "output": {
+            "name": "Not provided",
+            "email": "Not provided",
+            "phone": "Not provided",
+            "professional_summary": "Senior Full Stack Engineer with 5.5 years of experience building scalable web applications. Expertise in Python, React, Vue.js, and cloud infrastructure.",
+            "experience": [
+              {
+                "title": "Senior Software Engineer",
+                "company": "TechCorp",
+                "duration": "2 years",
+                "achievements": [
+                  "Architected microservices system handling 1M+ events/day",
+                  "Led team of 3 developers, mentored junior engineers",
+                  "Achieved 40% performance improvement",
+                  "Reduced deployment time by 50%",
+                  "Technologies used: FastAPI, Django, React, Vue.js, PostgreSQL, MongoDB, Docker, Kubernetes"
+                ]
+              },
+              {
+                "title": "Mid-Level Full Stack Developer",
+                "company": "StartupXYZ",
+                "duration": "2 years",
+                "achievements": [
+                  "Developed full-stack applications with React and Python",
+                  "Implemented REST APIs and database optimization",
+                  "Obtained AWS Solutions Architect Professional certification"
+                ]
+              },
+              {
+                "title": "Junior Developer",
+                "company": "WebAgency",
+                "duration": "1.5 years",
+                "achievements": [
+                  "Built web applications using JavaScript and Python",
+                  "Learned agile development and code review practices"
+                ]
+              }
+            ],
+            "education": [
+              {
+                "degree": "Bachelor's in Computer Science",
+                "institution": "State University",
+                "graduation_year": "2018",
+                "gpa": "Not provided"
+              }
+            ],
+            "skills": [
+              "Python",
+              "Java",
+              "JavaScript",
+              "TypeScript",
+              "FastAPI",
+              "Django",
+              "Spring Boot",
+              "React",
+              "Vue.js",
+              "HTML",
+              "CSS",
+              "PostgreSQL",
+              "MongoDB",
+              "MySQL",
+              "Redis",
+              "AWS",
+              "GCP",
+              "Docker",
+              "Kubernetes",
+              "GitHub Actions",
+              "Microservices Architecture",
+              "REST APIs",
+              "Database Optimization",
+              "Agile Development",
+              "Code Review",
+              "Team Leadership",
+              "Mentoring"
+            ],
+            "certifications": [
+              "AWS Solutions Architect Professional",
+              "Certified Kubernetes Administrator (CKA)"
+            ],
+            "projects": [],
+            "years_of_experience": 5.5
+          },
+          "execution": 1
+        },
+        "created_at": "2026-11-26T08:09:00.965364",
+        "updated_at": "2026-11-26T08:09:00.965364",
+        "keywords": [
+          "Resume Parsing Agent",
+          "execution"
+        ],
+        "metadata": {
+          "execution_count": 1
+        }
+      },
+      {
+        "id": "8fb9b730-f5cb-4335-ab4a-7e49debf30c9",
+        "memory_type": "episodic",
+        "agent_id": "resume-parsing-agent",
+        "content": {
+          "candidate_name": "Not provided",
+          "parsed_resume": {
+            "name": "Not provided",
+            "email": "Not provided",
+            "phone": "Not provided",
+            "professional_summary": "Senior Full Stack Engineer with 5.5 years of experience building scalable web applications. Expertise in Python, React, Vue.js, and cloud infrastructure.",
+            "experience": [
+              {
+                "title": "Senior Software Engineer",
+                "company": "TechCorp",
+                "duration": "2 years",
+                "achievements": [
+                  "Architected microservices system handling 1M+ events/day",
+                  "Led team of 3 developers, mentored junior engineers",
+                  "Achieved 40% performance improvement",
+                  "Reduced deployment time by 50%",
+                  "Technologies used: FastAPI, Django, React, Vue.js, PostgreSQL, MongoDB, Docker, Kubernetes"
+                ]
+              },
+              {
+                "title": "Mid-Level Full Stack Developer",
+                "company": "StartupXYZ",
+                "duration": "2 years",
+                "achievements": [
+                  "Developed full-stack applications with React and Python",
+                  "Implemented REST APIs and database optimization",
+                  "Obtained AWS Solutions Architect Professional certification"
+                ]
+              },
+              {
+                "title": "Junior Developer",
+                "company": "WebAgency",
+                "duration": "1.5 years",
+                "achievements": [
+                  "Built web applications using JavaScript and Python",
+                  "Learned agile development and code review practices"
+                ]
+              }
+            ],
+            "education": [
+              {
+                "degree": "Bachelor's in Computer Science",
+                "institution": "State University",
+                "graduation_year": "2018",
+                "gpa": "Not provided"
+              }
+            ],
+            "skills": [
+              "Python",
+              "Java",
+              "JavaScript",
+              "TypeScript",
+              "FastAPI",
+              "Django",
+              "Spring Boot",
+              "React",
+              "Vue.js",
+              "HTML",
+              "CSS",
+              "PostgreSQL",
+              "MongoDB",
+              "MySQL",
+              "Redis",
+              "AWS",
+              "GCP",
+              "Docker",
+              "Kubernetes",
+              "GitHub Actions",
+              "Microservices Architecture",
+              "REST APIs",
+              "Database Optimization",
+              "Agile Development",
+              "Code Review",
+              "Team Leadership",
+              "Mentoring"
+            ],
+            "certifications": [
+              "AWS Solutions Architect Professional",
+              "Certified Kubernetes Administrator (CKA)"
+            ],
+            "projects": [],
+            "years_of_experience": 5.5
+          }
+        },
+        "created_at": "2026-11-26T08:09:00.965364",
+        "updated_at": "2026-11-26T08:09:00.965364",
+        "keywords": [
+          "Python",
+          "Java",
+          "JavaScript",
+          "TypeScript",
+          "FastAPI",
+          "Django",
+          "Spring Boot",
+          "React",
+          "Vue.js",
+          "HTML",
+          "CSS",
+          "PostgreSQL",
+          "MongoDB",
+          "MySQL",
+          "Redis",
+          "AWS",
+          "GCP",
+          "Docker",
+          "Kubernetes",
+          "GitHub Actions",
+          "Microservices Architecture",
+          "REST APIs",
+          "Database Optimization",
+          "Agile Development",
+          "Code Review",
+          "Team Leadership",
+          "Mentoring"
+        ],
+        "metadata": {
+          "agent": "resume_parsing",
+          "type": "resume_extraction",
+          "candidate": "Not provided"
+        }
+      },
+      {
+        "id": "0463f2a1-fe2f-4596-adb9-ac8d0e78f5f8",
+        "memory_type": "episodic",
+        "agent_id": "screening-agent",
+        "content": {
+          "output": {
+            "matched_skills": [
+              "Full-stack development",
+              "Python",
+              "Java",
+              "React.js",
+              "Vue.js",
+              "Microservices architecture",
+              "Docker",
+              "Containerization",
+              "SQL databases",
+              "NoSQL databases",
+              "REST API design",
+              "REST API implementation",
+              "CI/CD pipelines",
+              "Deployment automation",
+              "Kubernetes orchestration",
+              "AWS",
+              "GCP",
+              "Cloud platforms",
+              "Mentoring"
+            ],
+            "missing_skills": [
+              "GraphQL",
+              "Real-time systems"
+            ],
+            "experience_match": "senior",
+            "years_experience_match": {
+              "candidate_years": 5.5,
+              "required_years": 5,
+              "meets_requirement": true
+            },
+            "skill_match_percentage": 95,
+            "experience_alignment_score": 98,
+            "preliminary_score": 94,
+            "critical_gaps": [],
+            "strengths": [
+              "Exceeds minimum years of experience requirement (5.5 years vs 5 required)",
+              "100% match on all required technical skills",
+              "Strong match on preferred skills (7 out of 9 preferred skills present)",
+              "Proven senior-level experience with team leadership and mentoring",
+              "Extensive microservices architecture experience (1M+ events/day system)",
+              "Demonstrated expertise in both Python and Java backend frameworks (FastAPI, Django, Spring Boot)",
+              "Proficient in both required frontend frameworks (React and Vue.js)",
+              "Strong DevOps capabilities with Docker, Kubernetes, and CI/CD (GitHub Actions)",
+              "Experience with both SQL (PostgreSQL, MySQL) and NoSQL (MongoDB, Redis) databases",
+              "Multi-cloud experience (AWS, GCP) with professional AWS certification",
+              "Proven track record of performance optimization (40% improvement, 50% deployment time reduction)",
+              "Active mentoring experience and code review leadership",
+              "Certified Kubernetes Administrator (CKA) - validates container orchestration expertise",
+              "High semantic alignment score (79.07%) indicates strong thematic fit with role"
+            ],
+            "recommendation": "strong_match",
+            "reasoning": "This candidate is an excellent match for the Senior Full Stack Engineer position. They meet or exceed all critical requirements: 5.5 years of experience (exceeding the 5-year minimum), senior-level title and responsibilities, and 100% coverage of all 14 required technical skills. The candidate demonstrates deep expertise in the core technical stack including Python/Java backends, React/Vue.js frontends, microservices architecture, containerization (Docker/Kubernetes), and both SQL/NoSQL databases. Their experience architecting systems handling 1M+ events/day and leading development teams aligns perfectly with the role's architectural and mentoring responsibilities. The only missing skills are GraphQL and real-time systems, both of which are preferred (not required) skills. With relevant certifications (AWS Solutions Architect Professional, CKA), proven performance improvements, and strong semantic alignment (79.07%), this candidate should proceed to the next interview stage. The preliminary score of 94/100 reflects exceptional alignment across technical skills, experience level, and job responsibilities."
+          },
+          "execution": 1
+        },
+        "created_at": "2026-11-26T08:09:11.754546",
+        "updated_at": "2026-11-26T08:09:11.754546",
+        "keywords": [
+          "Screening Agent",
+          "execution"
+        ],
+        "metadata": {
+          "execution_count": 1
+        }
+      },
+      {
+        "id": "02c48edd-85d7-401d-bc7e-0d6b137b580f",
+        "memory_type": "episodic",
+        "agent_id": "job-analysis-agent",
+        "content": {
+          "output": {
+            "job_title": "Senior Full Stack Engineer",
+            "company": "InnovateTech Inc.",
+            "location": "Remote",
+            "employment_type": "Full-time",
+            "experience_level": "senior",
+            "years_experience_required": 5,
+            "salary_range": "$150,000 - $180,000",
+            "required_skills": [
+              "Full-stack development",
+              "Python",
+              "Java",
+              "React.js",
+              "Vue.js",
+              "Microservices architecture",
+              "Docker",
+              "Containerization",
+              "SQL databases",
+              "NoSQL databases",
+              "REST API design",
+              "REST API implementation",
+              "CI/CD pipelines",
+              "Deployment automation"
+            ],
+            "preferred_skills": [
+              "Kubernetes orchestration",
+              "AWS",
+              "GCP",
+              "Cloud platforms",
+              "GraphQL",
+              "Real-time systems",
+              "Mentoring"
+            ],
+            "key_responsibilities": [
+              "Design and implement scalable backend services using Python or Java",
+              "Develop modern, responsive frontend interfaces using React or Vue.js",
+              "Mentor junior developers and conduct code reviews",
+              "Participate in architectural decisions and technical planning"
+            ],
+            "education_requirements": [],
+            "technical_stack": {
+              "backend": [
+                "Python",
+                "Java"
+              ],
+              "frontend": [
+                "React.js",
+                "Vue.js"
+              ],
+              "infrastructure": [
+                "Docker",
+                "Kubernetes",
+                "CI/CD"
+              ],
+              "databases": [
+                "SQL",
+                "NoSQL"
+              ],
+              "cloud": [
+                "AWS",
+                "GCP"
+              ],
+              "api": [
+                "REST",
+                "GraphQL"
+              ]
+            },
+            "job_summary": "InnovateTech Inc. is seeking a Senior Full Stack Engineer with 5+ years of experience to design and implement scalable backend services and modern frontend interfaces. The role involves working with Python/Java on the backend, React/Vue.js on the frontend, and requires expertise in microservices, containerization, and CI/CD. The position offers remote work with a competitive salary range of $150,000-$180,000 and includes mentoring responsibilities and participation in architectural decisions."
+          },
+          "execution": 1
+        },
+        "created_at": "2026-11-26T08:08:58.867770",
+        "updated_at": "2026-11-26T08:08:58.867770",
+        "keywords": [
+          "Job Analysis Agent",
+          "execution"
+        ],
+        "metadata": {
+          "execution_count": 1
+        }
+      },
+      {
+        "id": "0acaf824-a34e-4fb8-b5c8-358170558991",
+        "memory_type": "episodic",
+        "agent_id": "screening-agent",
+        "content": {
+          "candidate": "Not provided",
+          "screening_result": {
+            "matched_skills": [
+              "Full-stack development",
+              "Python",
+              "Java",
+              "React.js",
+              "Vue.js",
+              "Microservices architecture",
+              "Docker",
+              "Containerization",
+              "SQL databases",
+              "NoSQL databases",
+              "REST API design",
+              "REST API implementation",
+              "CI/CD pipelines",
+              "Deployment automation",
+              "Kubernetes orchestration",
+              "AWS",
+              "GCP",
+              "Cloud platforms",
+              "Mentoring"
+            ],
+            "missing_skills": [
+              "GraphQL",
+              "Real-time systems"
+            ],
+            "experience_match": "senior",
+            "years_experience_match": {
+              "candidate_years": 5.5,
+              "required_years": 5,
+              "meets_requirement": true
+            },
+            "skill_match_percentage": 95,
+            "experience_alignment_score": 98,
+            "preliminary_score": 94,
+            "critical_gaps": [],
+            "strengths": [
+              "Exceeds minimum years of experience requirement (5.5 years vs 5 required)",
+              "100% match on all required technical skills",
+              "Strong match on preferred skills (7 out of 9 preferred skills present)",
+              "Proven senior-level experience with team leadership and mentoring",
+              "Extensive microservices architecture experience (1M+ events/day system)",
+              "Demonstrated expertise in both Python and Java backend frameworks (FastAPI, Django, Spring Boot)",
+              "Proficient in both required frontend frameworks (React and Vue.js)",
+              "Strong DevOps capabilities with Docker, Kubernetes, and CI/CD (GitHub Actions)",
+              "Experience with both SQL (PostgreSQL, MySQL) and NoSQL (MongoDB, Redis) databases",
+              "Multi-cloud experience (AWS, GCP) with professional AWS certification",
+              "Proven track record of performance optimization (40% improvement, 50% deployment time reduction)",
+              "Active mentoring experience and code review leadership",
+              "Certified Kubernetes Administrator (CKA) - validates container orchestration expertise",
+              "High semantic alignment score (79.07%) indicates strong thematic fit with role"
+            ],
+            "recommendation": "strong_match",
+            "reasoning": "This candidate is an excellent match for the Senior Full Stack Engineer position. They meet or exceed all critical requirements: 5.5 years of experience (exceeding the 5-year minimum), senior-level title and responsibilities, and 100% coverage of all 14 required technical skills. The candidate demonstrates deep expertise in the core technical stack including Python/Java backends, React/Vue.js frontends, microservices architecture, containerization (Docker/Kubernetes), and both SQL/NoSQL databases. Their experience architecting systems handling 1M+ events/day and leading development teams aligns perfectly with the role's architectural and mentoring responsibilities. The only missing skills are GraphQL and real-time systems, both of which are preferred (not required) skills. With relevant certifications (AWS Solutions Architect Professional, CKA), proven performance improvements, and strong semantic alignment (79.07%), this candidate should proceed to the next interview stage. The preliminary score of 94/100 reflects exceptional alignment across technical skills, experience level, and job responsibilities."
+          },
+          "semantic_similarity": 0.7906501293182373,
+          "semantic_interpretation": "Strong semantic alignment (79.1%)"
+        },
+        "created_at": "2026-11-26T08:09:11.754546",
+        "updated_at": "2026-11-26T08:09:11.754546",
+        "keywords": [
+          "screening",
+          "Not provided",
+          "semantic"
+        ],
+        "metadata": {
+          "agent": "screening",
+          "type": "screening_result",
+          "preliminary_score": 94,
+          "semantic_similarity": 0.7906501293182373
+        }
+      },
+      {
+        "id": "62622a42-c3b7-48a5-b8a6-82352f826085",
+        "memory_type": "episodic",
+        "agent_id": "evaluation-agent",
+        "content": {
+          "output": {
+            "technical_skills_score": 96,
+            "experience_score": 95,
+            "education_score": 85,
+            "cultural_fit_potential": "high",
+            "growth_potential": "high",
+            "risk_factors": [
+              "No GraphQL experience listed - may require onboarding if GraphQL is actively used",
+              "No explicit real-time systems experience mentioned (WebSockets, Server-Sent Events, etc.)",
+              "Limited information on system design at enterprise scale beyond the 1M+ events/day system",
+              "No mention of testing strategies or quality assurance practices",
+              "Relatively short tenure at each position (1.5-2 years) - may indicate potential retention concerns",
+              "No open-source contributions or side projects mentioned to demonstrate passion/continuous learning",
+              "Spring Boot mentioned but limited Java backend depth compared to Python expertise"
+            ],
+            "strengths": [
+              "Exceptional technical breadth: Full mastery of required tech stack (Python, Java, React, Vue.js, microservices, Docker, Kubernetes)",
+              "Proven scalability expertise: Successfully architected and maintained systems handling 1M+ events/day",
+              "Strong leadership credentials: Led 3-person team, mentored junior engineers, conducted code reviews",
+              "Outstanding performance optimization track record: 40% performance improvement, 50% deployment time reduction",
+              "Multi-cloud proficiency with professional certifications: AWS Solutions Architect Professional and CKA demonstrate commitment to excellence",
+              "Comprehensive database experience: Both SQL (PostgreSQL, MySQL) and NoSQL (MongoDB, Redis) expertise",
+              "Modern DevOps practices: Docker, Kubernetes, CI/CD (GitHub Actions) implementation experience",
+              "Full-stack versatility: Equal comfort with backend (FastAPI, Django, Spring Boot) and frontend (React, Vue.js) technologies",
+              "Progressive career trajectory: Clear advancement from Junior to Mid-Level to Senior roles",
+              "API design expertise: REST API implementation and optimization across multiple projects",
+              "Agile methodology experience: Demonstrated understanding of modern software development practices",
+              "Semantic alignment of 79.07% indicates strong conceptual fit with role requirements",
+              "Meets exact experience requirement: 5.5 years exceeds 5-year minimum threshold",
+              "100% coverage of all 14 required technical skills with no critical gaps"
+            ],
+            "weaknesses": [
+              "GraphQL experience not demonstrated - a preferred skill that may be needed for modern API development",
+              "Real-time systems experience not explicitly mentioned - could limit effectiveness in certain architectural scenarios",
+              "Limited evidence of system design documentation or architectural decision records (ADRs)",
+              "No mention of monitoring, observability, or incident response experience (Prometheus, Grafana, PagerDuty)",
+              "Testing and quality assurance practices not highlighted (unit testing, integration testing, TDD)",
+              "Security best practices and implementation not explicitly addressed",
+              "No evidence of technical writing, documentation, or knowledge sharing beyond mentoring",
+              "Career progression shows relatively short tenures - longest position is 2 years",
+              "Limited information on cross-functional collaboration (product, design, stakeholders)",
+              "No mention of performance metrics, KPIs, or business impact beyond technical achievements",
+              "Spring Boot listed but Java experience appears secondary to Python expertise",
+              "No indication of experience with event-driven architectures or message queues beyond the microservices system"
+            ],
+            "missing_skills": [
+              "GraphQL (preferred skill)",
+              "Real-time systems (WebSockets, Server-Sent Events, streaming)",
+              "Message queues/Event streaming (Kafka, RabbitMQ, AWS SQS)",
+              "Monitoring and observability tools (Prometheus, Grafana, DataDog, New Relic)",
+              "Security practices (OAuth, JWT, encryption, security audits)",
+              "Testing frameworks (Jest, Pytest, JUnit, Cypress, Selenium)",
+              "Infrastructure as Code (Terraform, CloudFormation)",
+              "Service mesh technologies (Istio, Linkerd)",
+              "API gateway experience (Kong, AWS API Gateway)",
+              "Distributed tracing (Jaeger, Zipkin)"
+            ],
+            "gaps_to_address": [
+              "GraphQL implementation and schema design - if actively used in current tech stack",
+              "Real-time communication patterns and protocols for interactive features",
+              "Comprehensive testing strategy including unit, integration, and e2e testing approaches",
+              "Security implementation details and vulnerability management practices",
+              "Monitoring, alerting, and observability setup for production systems",
+              "Infrastructure as Code practices for reproducible deployments",
+              "Technical documentation and architectural decision-making process",
+              "Incident response and on-call rotation experience",
+              "Cross-functional collaboration examples with product and design teams",
+              "Long-term system maintenance and technical debt management strategies"
+            ],
+            "final_score": 93,
+            "recommendation": "strong_match",
+            "summary": "This candidate represents an exceptionally strong match for the Senior Full Stack Engineer position with a final score of 93/100. They demonstrate comprehensive mastery of all required technical skills (100% match) and exceed the experience threshold with 5.5 years of progressively responsible roles. Their technical profile is outstanding: proven expertise in Python/Java backends, React/Vue.js frontends, microservices architecture, containerization (Docker/Kubernetes), and multi-cloud platforms (AWS/GCP), backed by professional certifications (AWS Solutions Architect Professional, CKA). The candidate's experience architecting systems handling 1M+ events/day, achieving 40% performance improvements, and reducing deployment times by 50% demonstrates the scalability and optimization skills critical for this role. Leadership capabilities are well-established through team management, mentoring, and code review responsibilities. The 79.07% semantic alignment score confirms strong thematic fit. Minor gaps exist in GraphQL and real-time systems (both preferred, not required skills), and some areas like testing strategies and security practices could be explored further. The relatively short tenures (1.5-2 years per role) warrant discussion regarding career goals and retention. However, the candidate's technical excellence, proven track record, and comprehensive skill alignment make them an ideal candidate who should advance immediately to technical interviews. With minimal onboarding in GraphQL and real-time systems, this candidate could become a high-performing contributor and technical leader within the organization.",
+            "follow_up_questions": [
+              "Can you walk us through the architecture of the microservices system you built that handled 1M+ events/day? What were the key design decisions and trade-offs?",
+              "You've achieved a 40% performance improvement in your current role. Can you describe the specific bottlenecks you identified and the optimization techniques you applied?",
+              "Tell us about your experience mentoring junior engineers. What's your approach to code reviews and knowledge transfer?",
+              "While you have extensive REST API experience, have you worked with GraphQL? If not, what's your learning approach for new technologies?",
+              "Describe a situation where you had to make a critical architectural decision. How did you evaluate options and gain team consensus?",
+              "Your resume shows you've moved between companies every 1.5-2 years. What are you looking for in your next role for long-term growth?",
+              "Can you discuss your experience with real-time systems or event-driven architectures? Have you implemented WebSockets or similar technologies?",
+              "What's your approach to testing in full-stack applications? How do you ensure code quality and reliability?",
+              "How do you handle production incidents? Walk us through your monitoring, alerting, and incident response practices.",
+              "You have experience with both AWS and GCP. How do you decide between cloud providers, and what are the key differences in your implementation approach?",
+              "Describe your experience with CI/CD pipelines. What does your ideal deployment workflow look like?",
+              "How do you stay current with rapidly evolving technologies? Can you share examples of recent learning or skill development?",
+              "Tell us about a time when you had to balance technical debt against feature development. How did you approach this trade-off?",
+              "What's your experience with database optimization? Can you share specific examples of query optimization or schema design improvements?",
+              "How do you approach security in your applications, particularly in microservices architectures with multiple attack surfaces?"
+            ],
+            "interview_focus_areas": [
+              "System architecture and design: Deep dive into microservices design patterns, scalability considerations, and trade-off analysis",
+              "Performance optimization: Specific techniques, profiling tools, and methodology for achieving documented 40% improvement",
+              "Leadership and mentoring: Code review philosophy, team collaboration approach, and conflict resolution strategies",
+              "GraphQL knowledge gap: Assess learning agility and ability to quickly adopt new technologies",
+              "Real-time systems: Explore any undocumented experience with WebSockets, streaming, or event-driven patterns",
+              "Testing and quality assurance: Unit testing, integration testing, TDD practices, and quality metrics",
+              "Production operations: Monitoring, observability, incident response, and on-call experience",
+              "Security practices: Authentication, authorization, data protection, and vulnerability management",
+              "Career goals and retention: Long-term vision, growth expectations, and reasons for previous role changes",
+              "Database optimization: Query performance, indexing strategies, and NoSQL vs SQL decision-making",
+              "CI/CD implementation: Pipeline design, deployment strategies (blue-green, canary), and rollback procedures",
+              "Cross-functional collaboration: Examples of working with product managers, designers, and stakeholders",
+              "Technical decision-making: Framework selection, technology evaluation, and architectural trade-offs",
+              "Cloud architecture: Multi-cloud strategy, cost optimization, and cloud-native design patterns",
+              "Problem-solving approach: Live coding session or system design exercise to assess real-time technical skills"
+            ]
+          },
+          "execution": 1
+        },
+        "created_at": "2026-11-26T08:09:43.717581",
+        "updated_at": "2026-11-26T08:09:43.717581",
+        "keywords": [
+          "Evaluation Agent",
+          "execution"
+        ],
+        "metadata": {
+          "execution_count": 1
+        }
+      },
+      {
+        "id": "898a28be-a580-4f6d-b0d0-d99a5bbd12c9",
+        "memory_type": "episodic",
+        "agent_id": "orchestrator-agent",
+        "content": {
+          "workflow_completion": "screening_completed",
+          "candidate": "Not provided",
+          "final_score": 93
+        },
+        "created_at": "2026-11-26T08:09:43.717581",
+        "updated_at": "2026-11-26T08:09:43.717581",
+        "keywords": [
+          "workflow",
+          "screening",
+          "completed"
+        ],
+        "metadata": {
+          "type": "workflow_completion",
+          "candidate": "Not provided",
+          "score": 93
+        }
+      }
+    ],
+    "semantic": [
+      {
+        "id": "f8763512-f6a2-49e5-9ec5-54cd2022c8e7",
+        "memory_type": "semantic",
+        "agent_id": "",
+        "content": {
+          "job_title": "Senior Full Stack Engineer",
+          "analysis": {
+            "job_title": "Senior Full Stack Engineer",
+            "company": "InnovateTech Inc.",
+            "location": "Remote",
+            "employment_type": "Full-time",
+            "experience_level": "senior",
+            "years_experience_required": 5,
+            "salary_range": "$150,000 - $180,000",
+            "required_skills": [
+              "Full-stack development",
+              "Python",
+              "Java",
+              "React.js",
+              "Vue.js",
+              "Microservices architecture",
+              "Docker",
+              "Containerization",
+              "SQL databases",
+              "NoSQL databases",
+              "REST API design",
+              "REST API implementation",
+              "CI/CD pipelines",
+              "Deployment automation"
+            ],
+            "preferred_skills": [
+              "Kubernetes orchestration",
+              "AWS",
+              "GCP",
+              "Cloud platforms",
+              "GraphQL",
+              "Real-time systems",
+              "Mentoring"
+            ],
+            "key_responsibilities": [
+              "Design and implement scalable backend services using Python or Java",
+              "Develop modern, responsive frontend interfaces using React or Vue.js",
+              "Mentor junior developers and conduct code reviews",
+              "Participate in architectural decisions and technical planning"
+            ],
+            "education_requirements": [],
+            "technical_stack": {
+              "backend": [
+                "Python",
+                "Java"
+              ],
+              "frontend": [
+                "React.js",
+                "Vue.js"
+              ],
+              "infrastructure": [
+                "Docker",
+                "Kubernetes",
+                "CI/CD"
+              ],
+              "databases": [
+                "SQL",
+                "NoSQL"
+              ],
+              "cloud": [
+                "AWS",
+                "GCP"
+              ],
+              "api": [
+                "REST",
+                "GraphQL"
+              ]
+            },
+            "job_summary": "InnovateTech Inc. is seeking a Senior Full Stack Engineer with 5+ years of experience to design and implement scalable backend services and modern frontend interfaces. The role involves working with Python/Java on the backend, React/Vue.js on the frontend, and requires expertise in microservices, containerization, and CI/CD. The position offers remote work with a competitive salary range of $150,000-$180,000 and includes mentoring responsibilities and participation in architectural decisions."
+          }
+        },
+        "created_at": "2026-11-26T08:08:58.866769",
+        "updated_at": "2026-11-26T08:08:58.866769",
+        "keywords": [
+          "Full-stack development",
+          "Python",
+          "Java",
+          "React.js",
+          "Vue.js",
+          "Microservices architecture",
+          "Docker",
+          "Containerization",
+          "SQL databases",
+          "NoSQL databases",
+          "REST API design",
+          "REST API implementation",
+          "CI/CD pipelines",
+          "Deployment automation"
+        ],
+        "metadata": {
+          "agent": "job_analysis",
+          "type": "job_analysis"
+        }
+      },
+      {
+        "id": "aa2d754c-5b89-4ae6-ab43-3c72a9d91620",
+        "memory_type": "semantic",
+        "agent_id": "",
+        "content": {
+          "type": "semantic_similarity",
+          "similarity_score": 0.7906501293182373,
+          "interpretation": "Strong semantic alignment (79.1%)",
+          "resume_embedding_dims": 384,
+          "job_embedding_dims": 384
+        },
+        "created_at": "2026-11-26T08:09:00.988267",
+        "updated_at": "2026-11-26T08:09:00.988267",
+        "keywords": [
+          "semantic",
+          "similarity",
+          "alignment"
+        ],
+        "metadata": {
+          "similarity_score": 0.7906501293182373
+        }
+      },
+      {
+        "id": "004cecaa-b690-4f9b-b7dd-3d80871dd120",
+        "memory_type": "semantic",
+        "agent_id": "",
+        "content": {
+          "candidate": "Not provided",
+          "evaluation": {
+            "technical_skills_score": 96,
+            "experience_score": 95,
+            "education_score": 85,
+            "cultural_fit_potential": "high",
+            "growth_potential": "high",
+            "risk_factors": [
+              "No GraphQL experience listed - may require onboarding if GraphQL is actively used",
+              "No explicit real-time systems experience mentioned (WebSockets, Server-Sent Events, etc.)",
+              "Limited information on system design at enterprise scale beyond the 1M+ events/day system",
+              "No mention of testing strategies or quality assurance practices",
+              "Relatively short tenure at each position (1.5-2 years) - may indicate potential retention concerns",
+              "No open-source contributions or side projects mentioned to demonstrate passion/continuous learning",
+              "Spring Boot mentioned but limited Java backend depth compared to Python expertise"
+            ],
+            "strengths": [
+              "Exceptional technical breadth: Full mastery of required tech stack (Python, Java, React, Vue.js, microservices, Docker, Kubernetes)",
+              "Proven scalability expertise: Successfully architected and maintained systems handling 1M+ events/day",
+              "Strong leadership credentials: Led 3-person team, mentored junior engineers, conducted code reviews",
+              "Outstanding performance optimization track record: 40% performance improvement, 50% deployment time reduction",
+              "Multi-cloud proficiency with professional certifications: AWS Solutions Architect Professional and CKA demonstrate commitment to excellence",
+              "Comprehensive database experience: Both SQL (PostgreSQL, MySQL) and NoSQL (MongoDB, Redis) expertise",
+              "Modern DevOps practices: Docker, Kubernetes, CI/CD (GitHub Actions) implementation experience",
+              "Full-stack versatility: Equal comfort with backend (FastAPI, Django, Spring Boot) and frontend (React, Vue.js) technologies",
+              "Progressive career trajectory: Clear advancement from Junior to Mid-Level to Senior roles",
+              "API design expertise: REST API implementation and optimization across multiple projects",
+              "Agile methodology experience: Demonstrated understanding of modern software development practices",
+              "Semantic alignment of 79.07% indicates strong conceptual fit with role requirements",
+              "Meets exact experience requirement: 5.5 years exceeds 5-year minimum threshold",
+              "100% coverage of all 14 required technical skills with no critical gaps"
+            ],
+            "weaknesses": [
+              "GraphQL experience not demonstrated - a preferred skill that may be needed for modern API development",
+              "Real-time systems experience not explicitly mentioned - could limit effectiveness in certain architectural scenarios",
+              "Limited evidence of system design documentation or architectural decision records (ADRs)",
+              "No mention of monitoring, observability, or incident response experience (Prometheus, Grafana, PagerDuty)",
+              "Testing and quality assurance practices not highlighted (unit testing, integration testing, TDD)",
+              "Security best practices and implementation not explicitly addressed",
+              "No evidence of technical writing, documentation, or knowledge sharing beyond mentoring",
+              "Career progression shows relatively short tenures - longest position is 2 years",
+              "Limited information on cross-functional collaboration (product, design, stakeholders)",
+              "No mention of performance metrics, KPIs, or business impact beyond technical achievements",
+              "Spring Boot listed but Java experience appears secondary to Python expertise",
+              "No indication of experience with event-driven architectures or message queues beyond the microservices system"
+            ],
+            "missing_skills": [
+              "GraphQL (preferred skill)",
+              "Real-time systems (WebSockets, Server-Sent Events, streaming)",
+              "Message queues/Event streaming (Kafka, RabbitMQ, AWS SQS)",
+              "Monitoring and observability tools (Prometheus, Grafana, DataDog, New Relic)",
+              "Security practices (OAuth, JWT, encryption, security audits)",
+              "Testing frameworks (Jest, Pytest, JUnit, Cypress, Selenium)",
+              "Infrastructure as Code (Terraform, CloudFormation)",
+              "Service mesh technologies (Istio, Linkerd)",
+              "API gateway experience (Kong, AWS API Gateway)",
+              "Distributed tracing (Jaeger, Zipkin)"
+            ],
+            "gaps_to_address": [
+              "GraphQL implementation and schema design - if actively used in current tech stack",
+              "Real-time communication patterns and protocols for interactive features",
+              "Comprehensive testing strategy including unit, integration, and e2e testing approaches",
+              "Security implementation details and vulnerability management practices",
+              "Monitoring, alerting, and observability setup for production systems",
+              "Infrastructure as Code practices for reproducible deployments",
+              "Technical documentation and architectural decision-making process",
+              "Incident response and on-call rotation experience",
+              "Cross-functional collaboration examples with product and design teams",
+              "Long-term system maintenance and technical debt management strategies"
+            ],
+            "final_score": 93,
+            "recommendation": "strong_match",
+            "summary": "This candidate represents an exceptionally strong match for the Senior Full Stack Engineer position with a final score of 93/100. They demonstrate comprehensive mastery of all required technical skills (100% match) and exceed the experience threshold with 5.5 years of progressively responsible roles. Their technical profile is outstanding: proven expertise in Python/Java backends, React/Vue.js frontends, microservices architecture, containerization (Docker/Kubernetes), and multi-cloud platforms (AWS/GCP), backed by professional certifications (AWS Solutions Architect Professional, CKA). The candidate's experience architecting systems handling 1M+ events/day, achieving 40% performance improvements, and reducing deployment times by 50% demonstrates the scalability and optimization skills critical for this role. Leadership capabilities are well-established through team management, mentoring, and code review responsibilities. The 79.07% semantic alignment score confirms strong thematic fit. Minor gaps exist in GraphQL and real-time systems (both preferred, not required skills), and some areas like testing strategies and security practices could be explored further. The relatively short tenures (1.5-2 years per role) warrant discussion regarding career goals and retention. However, the candidate's technical excellence, proven track record, and comprehensive skill alignment make them an ideal candidate who should advance immediately to technical interviews. With minimal onboarding in GraphQL and real-time systems, this candidate could become a high-performing contributor and technical leader within the organization.",
+            "follow_up_questions": [
+              "Can you walk us through the architecture of the microservices system you built that handled 1M+ events/day? What were the key design decisions and trade-offs?",
+              "You've achieved a 40% performance improvement in your current role. Can you describe the specific bottlenecks you identified and the optimization techniques you applied?",
+              "Tell us about your experience mentoring junior engineers. What's your approach to code reviews and knowledge transfer?",
+              "While you have extensive REST API experience, have you worked with GraphQL? If not, what's your learning approach for new technologies?",
+              "Describe a situation where you had to make a critical architectural decision. How did you evaluate options and gain team consensus?",
+              "Your resume shows you've moved between companies every 1.5-2 years. What are you looking for in your next role for long-term growth?",
+              "Can you discuss your experience with real-time systems or event-driven architectures? Have you implemented WebSockets or similar technologies?",
+              "What's your approach to testing in full-stack applications? How do you ensure code quality and reliability?",
+              "How do you handle production incidents? Walk us through your monitoring, alerting, and incident response practices.",
+              "You have experience with both AWS and GCP. How do you decide between cloud providers, and what are the key differences in your implementation approach?",
+              "Describe your experience with CI/CD pipelines. What does your ideal deployment workflow look like?",
+              "How do you stay current with rapidly evolving technologies? Can you share examples of recent learning or skill development?",
+              "Tell us about a time when you had to balance technical debt against feature development. How did you approach this trade-off?",
+              "What's your experience with database optimization? Can you share specific examples of query optimization or schema design improvements?",
+              "How do you approach security in your applications, particularly in microservices architectures with multiple attack surfaces?"
+            ],
+            "interview_focus_areas": [
+              "System architecture and design: Deep dive into microservices design patterns, scalability considerations, and trade-off analysis",
+              "Performance optimization: Specific techniques, profiling tools, and methodology for achieving documented 40% improvement",
+              "Leadership and mentoring: Code review philosophy, team collaboration approach, and conflict resolution strategies",
+              "GraphQL knowledge gap: Assess learning agility and ability to quickly adopt new technologies",
+              "Real-time systems: Explore any undocumented experience with WebSockets, streaming, or event-driven patterns",
+              "Testing and quality assurance: Unit testing, integration testing, TDD practices, and quality metrics",
+              "Production operations: Monitoring, observability, incident response, and on-call experience",
+              "Security practices: Authentication, authorization, data protection, and vulnerability management",
+              "Career goals and retention: Long-term vision, growth expectations, and reasons for previous role changes",
+              "Database optimization: Query performance, indexing strategies, and NoSQL vs SQL decision-making",
+              "CI/CD implementation: Pipeline design, deployment strategies (blue-green, canary), and rollback procedures",
+              "Cross-functional collaboration: Examples of working with product managers, designers, and stakeholders",
+              "Technical decision-making: Framework selection, technology evaluation, and architectural trade-offs",
+              "Cloud architecture: Multi-cloud strategy, cost optimization, and cloud-native design patterns",
+              "Problem-solving approach: Live coding session or system design exercise to assess real-time technical skills"
+            ]
+          },
+          "semantic_similarity": 0.7906501293182373
+        },
+        "created_at": "2026-11-26T08:09:43.717581",
+        "updated_at": "2026-11-26T08:09:43.717581",
+        "keywords": [
+          "evaluation",
+          "Not provided",
+          "semantic"
+        ],
+        "metadata": {
+          "agent": "evaluation",
+          "type": "candidate_evaluation",
+          "final_score": 93,
+          "semantic_similarity": 0.7906501293182373
+        }
+      }
+    ],
+    "taxonomic": [
+      {
+        "id": "0e43017b-4155-4ef9-a1ff-1efef9532611",
+        "memory_type": "taxonomic",
+        "agent_id": "",
+        "content": {
+          "skills": [
+            "Python",
+            "Java",
+            "JavaScript",
+            "TypeScript",
+            "FastAPI",
+            "Django",
+            "Spring Boot",
+            "React",
+            "Vue.js",
+            "HTML",
+            "CSS",
+            "PostgreSQL",
+            "MongoDB",
+            "MySQL",
+            "Redis",
+            "AWS",
+            "GCP",
+            "Docker",
+            "Kubernetes",
+            "GitHub Actions",
+            "Microservices Architecture",
+            "REST APIs",
+            "Database Optimization",
+            "Agile Development",
+            "Code Review",
+            "Team Leadership",
+            "Mentoring"
+          ],
+          "candidate": "Not provided"
+        },
+        "created_at": "2026-11-26T08:09:00.965364",
+        "updated_at": "2026-11-26T08:09:00.965364",
+        "keywords": [
+          "Python",
+          "Java",
+          "JavaScript",
+          "TypeScript",
+          "FastAPI",
+          "Django",
+          "Spring Boot",
+          "React",
+          "Vue.js",
+          "HTML",
+          "CSS",
+          "PostgreSQL",
+          "MongoDB",
+          "MySQL",
+          "Redis",
+          "AWS",
+          "GCP",
+          "Docker",
+          "Kubernetes",
+          "GitHub Actions",
+          "Microservices Architecture",
+          "REST APIs",
+          "Database Optimization",
+          "Agile Development",
+          "Code Review",
+          "Team Leadership",
+          "Mentoring"
+        ],
+        "metadata": {
+          "agent": "resume_parsing",
+          "type": "skills_taxonomy",
+          "candidate": "Not provided"
+        }
+      }
+    ],
+    "procedural": [
+      {
+        "id": "c9a851f4-1a85-43d7-88b4-7012dddb6140",
+        "memory_type": "procedural",
+        "agent_id": "",
+        "content": {
+          "evaluation_process": "comprehensive_evaluation",
+          "methodology": "multi_factor_assessment",
+          "components": [
+            "technical_skills",
+            "experience",
+            "education",
+            "cultural_fit",
+            "growth_potential"
+          ]
+        },
+        "created_at": "2026-11-26T08:09:43.717581",
+        "updated_at": "2026-11-26T08:09:43.717581",
+        "keywords": [
+          "evaluation",
+          "process",
+          "methodology"
+        ],
+        "metadata": {
+          "agent": "evaluation",
+          "type": "evaluation_methodology"
+        }
+      }
+    ],
+    "short_term": [
+      {
+        "id": "2a8d311d-fa8e-4c81-bf15-d431e4d2523f",
+        "memory_type": "short_term",
+        "agent_id": "orchestrator-agent",
+        "content": {
+          "workflow": "screening_initiated"
+        },
+        "created_at": "2026-11-26T08:08:51.798080",
+        "updated_at": "2026-11-26T08:08:51.798080",
+        "keywords": [
+          "workflow",
+          "screening"
+        ],
+        "metadata": {
+          "type": "workflow_start"
+        }
+      }
+    ]
+  }
+}

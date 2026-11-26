@@ -33,10 +33,20 @@ Provide evaluation results in JSON format.""",
         resume_data: dict,
         job_analysis: dict,
         screening_result: dict,
+        semantic_similarity: float = None,
         **kwargs
     ) -> Any:
         """Evaluate a candidate comprehensively."""
         config = self.get_config()
+        
+        # Build similarity context if available
+        similarity_context = ""
+        if semantic_similarity is not None:
+            similarity_context = f"""
+
+SEMANTIC ALIGNMENT SCORE:
+Semantic Similarity: {semantic_similarity:.2%}
+(Resume and job description have {semantic_similarity:.2%} semantic alignment)"""
         
         messages = [
             {
@@ -54,7 +64,7 @@ JOB REQUIREMENTS:
 {json.dumps(job_analysis, indent=2)}
 
 SCREENING RESULTS:
-{json.dumps(screening_result, indent=2)}
+{json.dumps(screening_result, indent=2)}{similarity_context}
 
 Provide your detailed evaluation in JSON format with:
 {{
@@ -85,13 +95,15 @@ Provide your detailed evaluation in JSON format with:
             content={
                 "candidate": resume_data.get("name"),
                 "evaluation": result,
+                "semantic_similarity": semantic_similarity,
             },
             agent_id=self.config.agent_id,
-            keywords=["evaluation", resume_data.get("name", "")],
+            keywords=["evaluation", resume_data.get("name", ""), "semantic"],
             metadata={
                 "agent": "evaluation",
                 "type": "candidate_evaluation",
                 "final_score": result.get("final_score", 0),
+                "semantic_similarity": semantic_similarity,
             },
         )
         
